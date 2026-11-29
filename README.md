@@ -139,9 +139,7 @@ Capstone/
 │   │   ├── Presentacion_Fase1_Terreno_Conectado.pdf
 │   │   ├── Carta_GANTT.jpeg
 │   │   └── PLANILLA DE EVALUACIÓN FASE 1.xlsx
-│   └── Evidencias Individuales/
-│       ├── Daniel_Avila/    → 1.1, 1.2, 1.3
-│       └── Raul_Gonzalez/  → 1.1, 1.2, 1.3
+│   └── Evidencias Individuales/        → 1.1, 1.2, 1.3 por integrante
 ├── Fase 2/  ← EVIDENCIAS AL CORTE 16-10-2026 · DOCUMENTOS ÁGILES ACTUALIZADOS AL 18-11-2026
 │   ├── Evidencias Grupales/            → 2.4, 2.6
 │   ├── Evidencias Individuales/        → 2.1 por integrante
@@ -149,7 +147,7 @@ Capstone/
 │   │                                          04 Definition of Done, 05 Diseño, 06 Retrospectivas
 │   └── Evidencias Proyecto/ → Presentación, documentación y sistema
 └── Fase 3/  ← CIERRE DEL PROYECTO APT · PRESENTACIÓN FINAL 19-11-2026
-    ├── Evidencias Grupales/            → Presentación Proyecto.pdf
+    ├── Evidencias Grupales/            → Presentación Proyecto (.pptx y .pdf)
     ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante
     └── Evidencias Proyecto/Documentacion/Diagramas/ → 5 diagramas SVG actualizados
 ```

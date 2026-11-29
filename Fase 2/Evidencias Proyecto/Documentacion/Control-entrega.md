@@ -19,8 +19,8 @@ Fase 1 se conserva. Las plantillas grupales anteriores y los diarios sin nombre 
 | Evidencias Grupales/Informe_Avance_Proyecto_APT_Fase2.docx | 23 | `4ce1800cffd154ff2cec9fe014c61b941b2cf5f18e6820f1cd11c09ececd348c` |
 | Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT (Español).docx | 3 | `8b91af7669b4e50c3e700acf51c8a5cfe9623560ffacda7d65f62b28c366536e` |
 | Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT (Inglés).docx | 3 | `e486890892e9753b18316948790e51f52ddd3ea45d5e1f836efb72b656e63ac1` |
-| Evidencias Individuales/Daniel_Avila/Avila_Daniel_2.1_APT122_DiarioReflexionFase2.docx | 2 | `82e6f43def2c594f39a82b7331dc127ebd82f280afbbd91617523adc81d2626c` |
-| Evidencias Individuales/Raul_Gonzalez/Gonzalez_Raul_2.1_APT122_DiarioReflexionFase2.docx | 2 | `dee12129d702c34c7a8ee45b733c81ef5eb0c05201e25578a7a984fae37942d9` |
+| Evidencias Individuales/Avila_Daniel_2.1_APT122_DiarioReflexionFase2.docx | 2 | `82e6f43def2c594f39a82b7331dc127ebd82f280afbbd91617523adc81d2626c` |
+| Evidencias Individuales/Gonzalez_Raul_2.1_APT122_DiarioReflexionFase2.docx | 2 | `dee12129d702c34c7a8ee45b733c81ef5eb0c05201e25578a7a984fae37942d9` |
 
 ## Revisión personal pendiente
 
