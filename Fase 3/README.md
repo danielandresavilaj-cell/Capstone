@@ -6,7 +6,7 @@ Producción: https://terrenoconectado.cl (la app en https://terrenoconectado.cl/
 
 ## Evidencias
 
-- **Evidencias Grupales:** `Presentación Proyecto.pdf` (versión final, 14 láminas) y `Presentación Proyecto.pptx`, en formato PowerPoint (12 láminas; ver nota). La presentación dura unos 15 minutos con la demo en vivo y tiempo para preguntas, según la guía 3.3.
+- **Evidencias Grupales:** `Presentación Proyecto.pptx` (PowerPoint) y `Presentación Proyecto.pdf`, la presentación final de 14 láminas. Dura unos 15 minutos con la demo en vivo y tiempo para preguntas, según la guía 3.3.
 - **Evidencias Individuales:** diario de reflexión 3.1 de cada integrante, identificado por apellido y nombre (`Avila_Daniel_…`, `Gonzalez_Raul_…`).
 
 ## Contenido de la presentación
@@ -34,5 +34,3 @@ Sigue los campos del Informe Final (guía 3.3):
   - matriz de requisitos en 100 % verde en lo implementado;
   - Lighthouse móvil 87;
   - aceptación en iPhone.
-
-> **Nota:** el `.pptx` corresponde a la versión de 12 láminas, recuperada del historial del repositorio. La versión final de 14 láminas es el `.pdf`.
