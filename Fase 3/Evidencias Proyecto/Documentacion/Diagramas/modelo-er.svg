@@ -1,1 +1,471 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880"><defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#20364d"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="40" y="48" text-anchor="start" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="Modelo ER actualizado de captura y supervisión">Modelo ER actualizado de captura y supervisión</text><text x="40" y="77" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="Relaciones principales · esquema vigente y simplificado">Relaciones principales · esquema vigente y simplificado</text><rect x="35" y="130" width="220" height="105" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="35" y="130" width="6" height="105" rx="3" fill="#42627f"/><text x="53" y="157" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="TENANT">TENANT</text><text x="53" y="181" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="PK id · empresa">PK id · empresa</text><rect x="35" y="300" width="220" height="110" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="35" y="300" width="6" height="110" rx="3" fill="#42627f"/><text x="53" y="327" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="USER">USER</text><text x="53" y="351" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="PK id · tenant_id · rol">PK id · tenant_id · rol</text><rect x="35" y="500" width="220" height="110" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="35" y="500" width="6" height="110" rx="3" fill="#42627f"/><text x="53" y="527" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="SITE">SITE</text><text x="53" y="551" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="PK id · tenant_id">PK id · tenant_id</text><rect x="340" y="130" width="250" height="110" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="340" y="130" width="6" height="110" rx="3" fill="#42627f"/><text x="358" y="157" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="TEMPLATE">TEMPLATE</text><text x="358" y="181" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="PK id · tenant_id">PK id · tenant_id</text><rect x="340" y="300" width="250" height="120" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="340" y="300" width="6" height="120" rx="3" fill="#42627f"/><text x="358" y="327" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="TEMPLATE_REVISION">TEMPLATE_REVISION</text><text x="358" y="351" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="template_id · versión">template_id · versión</text><rect x="340" y="510" width="250" height="120" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="340" y="510" width="6" height="120" rx="3" fill="#42627f"/><text x="358" y="537" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="TEMPLATE_ASSIGNMENT">TEMPLATE_ASSIGNMENT</text><text x="358" y="561" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="revision · site · rol">revision · site · rol</text><rect x="680" y="130" width="270" height="130" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="680" y="130" width="6" height="130" rx="3" fill="#137c78"/><text x="698" y="157" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="INSPECTION">INSPECTION</text><text x="698" y="181" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="UUIDv7 · site · asset_id">UUIDv7 · site · asset_id</text><text x="698" y="202" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="plantilla/revisión congelada">plantilla/revisión congelada</text><rect x="680" y="340" width="270" height="120" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="680" y="340" width="6" height="120" rx="3" fill="#42627f"/><text x="698" y="367" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="RESPONSE">RESPONSE</text><text x="698" y="391" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="inspection · template_item">inspection · template_item</text><rect x="680" y="545" width="270" height="130" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="680" y="545" width="6" height="130" rx="3" fill="#d08a29"/><text x="698" y="572" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="FINDING">FINDING</text><text x="698" y="596" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="inspection? · log_entry?">inspection? · log_entry?</text><text x="698" y="617" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="responsable · plazo · avance">responsable · plazo · avance</text><rect x="1040" y="125" width="300" height="100" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="1040" y="125" width="6" height="100" rx="3" fill="#42627f"/><text x="1058" y="152" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="ASSET">ASSET</text><text x="1058" y="176" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="site · template · QR hash">site · template · QR hash</text><rect x="1040" y="270" width="300" height="100" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="1040" y="270" width="6" height="100" rx="3" fill="#42627f"/><text x="1058" y="297" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="LOG_ENTRY">LOG_ENTRY</text><text x="1058" y="321" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="UUIDv7 · site · user">UUIDv7 · site · user</text><rect x="1040" y="415" width="300" height="100" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="1040" y="415" width="6" height="100" rx="3" fill="#42627f"/><text x="1058" y="442" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="ATTACHMENT">ATTACHMENT</text><text x="1058" y="466" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="owner: inspection / response">owner: inspection / response</text><text x="1058" y="487" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="finding / log_entry">finding / log_entry</text><rect x="1040" y="560" width="300" height="100" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="1040" y="560" width="6" height="100" rx="3" fill="#d08a29"/><text x="1058" y="587" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="INSPECTION_SIGNATURE">INSPECTION_SIGNATURE</text><text x="1058" y="611" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="inspection · signer · hash">inspection · signer · hash</text><rect x="1040" y="705" width="300" height="100" rx="11" fill="#f4f7fa" stroke="#cbd5df"/><rect x="1040" y="705" width="6" height="100" rx="3" fill="#d08a29"/><text x="1058" y="732" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="SYNC_LOG → CONFLICT_RECORD">SYNC_LOG → CONFLICT_RECORD</text><text x="1058" y="756" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="batch · winner + loser">batch · winner + loser</text><line x1="255" y1="350" x2="340" y2="350" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="297.5" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="1:N">1:N</text><line x1="255" y1="550" x2="340" y2="550" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="297.5" y="545" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="1:N">1:N</text><line x1="590" y1="185" x2="680" y2="185" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="635" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="1:N">1:N</text><line x1="465" y1="240" x2="465" y2="300" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="465" y="265" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="1:N">1:N</text><line x1="465" y1="420" x2="465" y2="510" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="465" y="460" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="asignación">asignación</text><line x1="950" y1="185" x2="1040" y2="175" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="995" y="175" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="0:1 asset">0:1 asset</text><line x1="815" y1="260" x2="815" y2="340" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="815" y="295" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="1:N">1:N</text><line x1="815" y1="460" x2="815" y2="545" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="815" y="497.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="0:N">0:N</text><line x1="950" y1="610" x2="1040" y2="320" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="995" y="460" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="origen alerta">origen alerta</text><line x1="950" y1="610" x2="1040" y2="465" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="995" y="532.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="evidencia">evidencia</text><line x1="950" y1="610" x2="1040" y2="610" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="995" y="605" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="firma">firma</text><line x1="1190" y1="660" x2="1190" y2="705" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="1190" y="677.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="1:N">1:N</text><text x="35" y="850" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="Vista resumida; las entidades de dominio incluyen tenant_id y políticas de aislamiento RLS.">Vista resumida; las entidades de dominio incluyen tenant_id y políticas de aislamiento RLS.</text></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 16.1.0 (0)
+ -->
+<!-- Pages: 1 -->
+<svg width="925pt" height="584pt"
+ viewBox="0.00 0.00 925.00 584.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 580.2)">
+<polygon fill="white" stroke="none" points="-4,4 -4,-580.2 921.38,-580.2 921.38,4 -4,4"/>
+<!-- TENANT -->
+<g id="node1" class="node">
+<title>TENANT</title>
+<polygon fill="#1f4e79" stroke="none" points="0,-313 0,-336.2 63.81,-336.2 63.81,-313 0,-313"/>
+<polygon fill="none" stroke="#1f4e79" points="0,-313 0,-336.2 63.81,-336.2 63.81,-313 0,-313"/>
+<text xml:space="preserve" text-anchor="start" x="9.6" y="-322.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">TENANT</text>
+<polygon fill="#eef3f9" stroke="none" points="0,-289.8 0,-313 63.81,-313 63.81,-289.8 0,-289.8"/>
+<polygon fill="none" stroke="#1f4e79" points="0,-289.8 0,-313 63.81,-313 63.81,-289.8 0,-289.8"/>
+<text xml:space="preserve" text-anchor="start" x="5" y="-297" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="0,-266.6 0,-289.8 63.81,-289.8 63.81,-266.6 0,-266.6"/>
+<polygon fill="none" stroke="#1f4e79" points="0,-266.6 0,-289.8 63.81,-289.8 63.81,-266.6 0,-266.6"/>
+<text xml:space="preserve" text-anchor="start" x="5" y="-273.8" font-family="Arial" font-size="11.00">name, slug</text>
+</g>
+<!-- APP_USER -->
+<g id="node2" class="node">
+<title>APP_USER</title>
+<polygon fill="#1f4e79" stroke="none" points="117.81,-465.6 117.81,-488.8 190.18,-488.8 190.18,-465.6 117.81,-465.6"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-465.6 117.81,-488.8 190.18,-488.8 190.18,-465.6 117.81,-465.6"/>
+<text xml:space="preserve" text-anchor="start" x="124.35" y="-474.9" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">APP_USER</text>
+<polygon fill="#eef3f9" stroke="none" points="117.81,-442.4 117.81,-465.6 190.18,-465.6 190.18,-442.4 117.81,-442.4"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-442.4 117.81,-465.6 190.18,-465.6 190.18,-442.4 117.81,-442.4"/>
+<text xml:space="preserve" text-anchor="start" x="122.81" y="-449.6" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="117.81,-419.2 117.81,-442.4 190.18,-442.4 190.18,-419.2 117.81,-419.2"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-419.2 117.81,-442.4 190.18,-442.4 190.18,-419.2 117.81,-419.2"/>
+<text xml:space="preserve" text-anchor="start" x="122.81" y="-426.4" font-family="Arial" font-size="11.00">FK tenant_id</text>
+<polygon fill="#eef3f9" stroke="none" points="117.81,-396 117.81,-419.2 190.18,-419.2 190.18,-396 117.81,-396"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-396 117.81,-419.2 190.18,-419.2 190.18,-396 117.81,-396"/>
+<text xml:space="preserve" text-anchor="start" x="122.81" y="-403.2" font-family="Arial" font-size="11.00">role</text>
+</g>
+<!-- TENANT&#45;&gt;APP_USER -->
+<g id="edge1" class="edge">
+<title>TENANT&#45;&gt;APP_USER</title>
+<path fill="none" stroke="#20364d" d="M65.48,-339.65C79.56,-356.18 96.21,-375.73 111.19,-393.32"/>
+<polygon fill="#20364d" stroke="#20364d" points="59.12,-339.9 66.74,-333.41 68.03,-334.93 60.42,-341.42 59.12,-339.9"/>
+<polyline fill="none" stroke="#20364d" points="62.28,-335.89 65.52,-339.7"/>
+<polygon fill="#20364d" stroke="#20364d" points="111.24,-393.37 114.3,-403.91 114.7,-397.44 117.51,-400.73 117.51,-400.73 117.51,-400.73 114.7,-397.44 121.15,-398.07 111.24,-393.37"/>
+</g>
+<!-- SITE -->
+<g id="node3" class="node">
+<title>SITE</title>
+<polygon fill="#1f4e79" stroke="none" points="117.81,-313 117.81,-336.2 190.18,-336.2 190.18,-313 117.81,-313"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-313 117.81,-336.2 190.18,-336.2 190.18,-313 117.81,-313"/>
+<text xml:space="preserve" text-anchor="start" x="141.77" y="-322.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">SITE</text>
+<polygon fill="#eef3f9" stroke="none" points="117.81,-289.8 117.81,-313 190.18,-313 190.18,-289.8 117.81,-289.8"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-289.8 117.81,-313 190.18,-313 190.18,-289.8 117.81,-289.8"/>
+<text xml:space="preserve" text-anchor="start" x="122.81" y="-297" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="117.81,-266.6 117.81,-289.8 190.18,-289.8 190.18,-266.6 117.81,-266.6"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-266.6 117.81,-289.8 190.18,-289.8 190.18,-266.6 117.81,-266.6"/>
+<text xml:space="preserve" text-anchor="start" x="122.81" y="-273.8" font-family="Arial" font-size="11.00">FK tenant_id</text>
+</g>
+<!-- TENANT&#45;&gt;SITE -->
+<g id="edge2" class="edge">
+<title>TENANT&#45;&gt;SITE</title>
+<path fill="none" stroke="#20364d" d="M68.31,-301.4C80.73,-301.4 94.85,-301.4 107.95,-301.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="64.52,-306.4 64.52,-296.4 66.52,-296.4 66.52,-306.4 64.52,-306.4"/>
+<polyline fill="none" stroke="#20364d" points="63.52,-301.4 68.52,-301.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="107.85,-301.4 117.85,-305.9 113.19,-301.4 117.52,-301.4 117.52,-301.4 117.52,-301.4 113.19,-301.4 117.85,-296.9 107.85,-301.4"/>
+</g>
+<!-- TEMPLATE -->
+<g id="node5" class="node">
+<title>TEMPLATE</title>
+<polygon fill="#1f4e79" stroke="none" points="117.81,-182 117.81,-205.2 190.18,-205.2 190.18,-182 117.81,-182"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-182 117.81,-205.2 190.18,-205.2 190.18,-182 117.81,-182"/>
+<text xml:space="preserve" text-anchor="start" x="124.36" y="-191.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">TEMPLATE</text>
+<polygon fill="#eef3f9" stroke="none" points="117.81,-158.8 117.81,-182 190.18,-182 190.18,-158.8 117.81,-158.8"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-158.8 117.81,-182 190.18,-182 190.18,-158.8 117.81,-158.8"/>
+<text xml:space="preserve" text-anchor="start" x="122.81" y="-166" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="117.81,-135.6 117.81,-158.8 190.18,-158.8 190.18,-135.6 117.81,-135.6"/>
+<polygon fill="none" stroke="#1f4e79" points="117.81,-135.6 117.81,-158.8 190.18,-158.8 190.18,-135.6 117.81,-135.6"/>
+<text xml:space="preserve" text-anchor="start" x="122.81" y="-142.8" font-family="Arial" font-size="11.00">FK tenant_id</text>
+</g>
+<!-- TENANT&#45;&gt;TEMPLATE -->
+<g id="edge3" class="edge">
+<title>TENANT&#45;&gt;TEMPLATE</title>
+<path fill="none" stroke="#20364d" d="M66.88,-264.34C81.66,-248.22 99.05,-229.24 114.33,-212.58"/>
+<polygon fill="#20364d" stroke="#20364d" points="67.88,-270.65 60.51,-263.89 61.86,-262.41 69.23,-269.17 67.88,-270.65"/>
+<polyline fill="none" stroke="#20364d" points="63.52,-268 66.9,-264.32"/>
+<polygon fill="#20364d" stroke="#20364d" points="114.19,-212.72 124.27,-208.39 117.8,-208.79 120.73,-205.6 120.73,-205.6 120.73,-205.6 117.8,-208.79 117.64,-202.31 114.19,-212.72"/>
+</g>
+<!-- USER_SITE -->
+<g id="node4" class="node">
+<title>USER_SITE</title>
+<polygon fill="#1f4e79" stroke="none" points="272.6,-421 272.6,-444.2 343.73,-444.2 343.73,-421 272.6,-421"/>
+<polygon fill="none" stroke="#1f4e79" points="272.6,-421 272.6,-444.2 343.73,-444.2 343.73,-421 272.6,-421"/>
+<text xml:space="preserve" text-anchor="start" x="277.6" y="-430.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">USER_SITE</text>
+<polygon fill="#eef3f9" stroke="none" points="272.6,-397.8 272.6,-421 343.73,-421 343.73,-397.8 272.6,-397.8"/>
+<polygon fill="none" stroke="#1f4e79" points="272.6,-397.8 272.6,-421 343.73,-421 343.73,-397.8 272.6,-397.8"/>
+<text xml:space="preserve" text-anchor="start" x="277.6" y="-405" font-family="Arial" font-size="11.00">FK user_id</text>
+<polygon fill="#eef3f9" stroke="none" points="272.6,-374.6 272.6,-397.8 343.73,-397.8 343.73,-374.6 272.6,-374.6"/>
+<polygon fill="none" stroke="#1f4e79" points="272.6,-374.6 272.6,-397.8 343.73,-397.8 343.73,-374.6 272.6,-374.6"/>
+<text xml:space="preserve" text-anchor="start" x="277.6" y="-381.8" font-family="Arial" font-size="11.00">FK site_id</text>
+</g>
+<!-- APP_USER&#45;&gt;USER_SITE -->
+<g id="edge4" class="edge">
+<title>APP_USER&#45;&gt;USER_SITE</title>
+<path fill="none" stroke="#20364d" d="M194.66,-433.8C215.45,-429.29 241,-423.75 262.49,-419.09"/>
+<polygon fill="#20364d" stroke="#20364d" points="191.94,-439.5 189.82,-429.73 191.78,-429.31 193.9,-439.08 191.94,-439.5"/>
+<polyline fill="none" stroke="#20364d" points="189.91,-434.83 194.79,-433.77"/>
+<polygon fill="#20364d" stroke="#20364d" points="262.58,-419.07 273.3,-421.35 267.79,-417.94 272.02,-417.02 272.02,-417.02 272.02,-417.02 267.79,-417.94 271.4,-412.55 262.58,-419.07"/>
+</g>
+<!-- INSPECTION -->
+<g id="node11" class="node">
+<title>INSPECTION</title>
+<polygon fill="#1f4e79" stroke="none" points="440.79,-327.8 440.79,-351 560.23,-351 560.23,-327.8 440.79,-327.8"/>
+<polygon fill="none" stroke="#1f4e79" points="440.79,-327.8 440.79,-351 560.23,-351 560.23,-327.8 440.79,-327.8"/>
+<text xml:space="preserve" text-anchor="start" x="466.89" y="-337.1" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">INSPECTION</text>
+<polygon fill="#eef3f9" stroke="none" points="440.79,-304.6 440.79,-327.8 560.23,-327.8 560.23,-304.6 440.79,-304.6"/>
+<polygon fill="none" stroke="#1f4e79" points="440.79,-304.6 440.79,-327.8 560.23,-327.8 560.23,-304.6 440.79,-304.6"/>
+<text xml:space="preserve" text-anchor="start" x="445.79" y="-311.8" font-family="Arial" font-size="11.00">PK id (UUIDv7)</text>
+<polygon fill="#eef3f9" stroke="none" points="440.79,-281.4 440.79,-304.6 560.23,-304.6 560.23,-281.4 440.79,-281.4"/>
+<polygon fill="none" stroke="#1f4e79" points="440.79,-281.4 440.79,-304.6 560.23,-304.6 560.23,-281.4 440.79,-281.4"/>
+<text xml:space="preserve" text-anchor="start" x="445.79" y="-288.6" font-family="Arial" font-size="11.00">FK site_id</text>
+<polygon fill="#eef3f9" stroke="none" points="440.79,-258.2 440.79,-281.4 560.23,-281.4 560.23,-258.2 440.79,-258.2"/>
+<polygon fill="none" stroke="#1f4e79" points="440.79,-258.2 440.79,-281.4 560.23,-281.4 560.23,-258.2 440.79,-258.2"/>
+<text xml:space="preserve" text-anchor="start" x="445.79" y="-265.4" font-family="Arial" font-size="11.00">FK executed_by</text>
+<polygon fill="#eef3f9" stroke="none" points="440.79,-235 440.79,-258.2 560.23,-258.2 560.23,-235 440.79,-235"/>
+<polygon fill="none" stroke="#1f4e79" points="440.79,-235 440.79,-258.2 560.23,-258.2 560.23,-235 440.79,-235"/>
+<text xml:space="preserve" text-anchor="start" x="445.79" y="-242.2" font-family="Arial" font-size="11.00">FK asset_id (opcional)</text>
+<polygon fill="#eef3f9" stroke="none" points="440.79,-211.8 440.79,-235 560.23,-235 560.23,-211.8 440.79,-211.8"/>
+<polygon fill="none" stroke="#1f4e79" points="440.79,-211.8 440.79,-235 560.23,-235 560.23,-211.8 440.79,-211.8"/>
+<text xml:space="preserve" text-anchor="start" x="445.79" y="-219" font-family="Arial" font-size="11.00">template_id + versión</text>
+</g>
+<!-- APP_USER&#45;&gt;INSPECTION -->
+<g id="edge16" class="edge">
+<title>APP_USER&#45;&gt;INSPECTION</title>
+<path fill="none" stroke="#20364d" d="M194.66,-456.84C240.63,-470.95 317.1,-486.09 372.14,-454.4 413.56,-430.55 397.82,-399.9 426.14,-361.4 428.79,-357.8 431.57,-354.18 434.45,-350.58"/>
+<polygon fill="#20364d" stroke="#20364d" points="189.5,-460.46 192.48,-450.92 194.39,-451.52 191.4,-461.06 189.5,-460.46"/>
+<polyline fill="none" stroke="#20364d" points="190.04,-455.39 194.81,-456.89"/>
+<polygon fill="#20364d" stroke="#20364d" points="434.33,-350.73 444.14,-345.84 437.71,-346.6 440.45,-343.25 440.45,-343.25 440.45,-343.25 437.71,-346.6 437.18,-340.14 434.33,-350.73"/>
+</g>
+<!-- SYNC_LOG -->
+<g id="node17" class="node">
+<title>SYNC_LOG</title>
+<polygon fill="#1f4e79" stroke="none" points="272.91,-553 272.91,-576.2 343.42,-576.2 343.42,-553 272.91,-553"/>
+<polygon fill="none" stroke="#1f4e79" points="272.91,-553 272.91,-576.2 343.42,-576.2 343.42,-553 272.91,-553"/>
+<text xml:space="preserve" text-anchor="start" x="277.91" y="-562.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">SYNC_LOG</text>
+<polygon fill="#eef3f9" stroke="none" points="272.91,-529.8 272.91,-553 343.42,-553 343.42,-529.8 272.91,-529.8"/>
+<polygon fill="none" stroke="#1f4e79" points="272.91,-529.8 272.91,-553 343.42,-553 343.42,-529.8 272.91,-529.8"/>
+<text xml:space="preserve" text-anchor="start" x="277.91" y="-537" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="272.91,-506.6 272.91,-529.8 343.42,-529.8 343.42,-506.6 272.91,-506.6"/>
+<polygon fill="none" stroke="#1f4e79" points="272.91,-506.6 272.91,-529.8 343.42,-529.8 343.42,-506.6 272.91,-506.6"/>
+<text xml:space="preserve" text-anchor="start" x="277.91" y="-513.8" font-family="Arial" font-size="11.00">FK user_id</text>
+</g>
+<!-- APP_USER&#45;&gt;SYNC_LOG -->
+<g id="edge6" class="edge">
+<title>APP_USER&#45;&gt;SYNC_LOG</title>
+<path fill="none" stroke="#20364d" d="M194.07,-467.82C215.59,-481.82 242.34,-499.22 264.42,-513.59"/>
+<polygon fill="#20364d" stroke="#20364d" points="188.02,-469.85 193.47,-461.47 195.15,-462.56 189.69,-470.94 188.02,-469.85"/>
+<polyline fill="none" stroke="#20364d" points="189.91,-465.11 194.1,-467.84"/>
+<polygon fill="#20364d" stroke="#20364d" points="264.28,-513.5 270.2,-522.72 268.75,-516.41 272.38,-518.77 272.38,-518.77 272.38,-518.77 268.75,-516.41 275.11,-515.18 264.28,-513.5"/>
+</g>
+<!-- SITE&#45;&gt;USER_SITE -->
+<g id="edge5" class="edge">
+<title>SITE&#45;&gt;USER_SITE</title>
+<path fill="none" stroke="#20364d" d="M193.75,-328.91C215.33,-344.22 242.24,-363.32 264.42,-379.07"/>
+<polygon fill="#20364d" stroke="#20364d" points="187.83,-330.83 193.61,-322.68 195.25,-323.84 189.46,-331.99 187.83,-330.83"/>
+<polyline fill="none" stroke="#20364d" points="189.91,-326.18 193.98,-329.07"/>
+<polygon fill="#20364d" stroke="#20364d" points="264.25,-378.94 269.8,-388.4 268.6,-382.03 272.13,-384.54 272.13,-384.54 272.13,-384.54 268.6,-382.03 275.01,-381.06 264.25,-378.94"/>
+</g>
+<!-- TEMPLATE_ASSIGNMENT -->
+<g id="node9" class="node">
+<title>TEMPLATE_ASSIGNMENT</title>
+<polygon fill="#1f4e79" stroke="none" points="426.14,-159 426.14,-182.2 574.87,-182.2 574.87,-159 426.14,-159"/>
+<polygon fill="none" stroke="#1f4e79" points="426.14,-159 426.14,-182.2 574.87,-182.2 574.87,-159 426.14,-159"/>
+<text xml:space="preserve" text-anchor="start" x="431.14" y="-168.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">TEMPLATE_ASSIGNMENT</text>
+<polygon fill="#eef3f9" stroke="none" points="426.14,-135.8 426.14,-159 574.87,-159 574.87,-135.8 426.14,-135.8"/>
+<polygon fill="none" stroke="#1f4e79" points="426.14,-135.8 426.14,-159 574.87,-159 574.87,-135.8 426.14,-135.8"/>
+<text xml:space="preserve" text-anchor="start" x="431.14" y="-143" font-family="Arial" font-size="11.00">FK template_revision_id</text>
+<polygon fill="#eef3f9" stroke="none" points="426.14,-112.6 426.14,-135.8 574.87,-135.8 574.87,-112.6 426.14,-112.6"/>
+<polygon fill="none" stroke="#1f4e79" points="426.14,-112.6 426.14,-135.8 574.87,-135.8 574.87,-112.6 426.14,-112.6"/>
+<text xml:space="preserve" text-anchor="start" x="431.14" y="-119.8" font-family="Arial" font-size="11.00">FK site_id</text>
+</g>
+<!-- SITE&#45;&gt;TEMPLATE_ASSIGNMENT -->
+<g id="edge12" class="edge">
+<title>SITE&#45;&gt;TEMPLATE_ASSIGNMENT</title>
+<path fill="none" stroke="#20364d" d="M194.94,-294.05C239.65,-284.86 313.52,-266.82 372.14,-238.4 380.22,-234.48 413.92,-210.35 444.62,-187.92"/>
+<polygon fill="#20364d" stroke="#20364d" points="192.14,-299.72 190.15,-289.92 192.11,-289.52 194.1,-299.32 192.14,-299.72"/>
+<polyline fill="none" stroke="#20364d" points="190.17,-295.02 195.07,-294.02"/>
+<polygon fill="#20364d" stroke="#20364d" points="444.42,-188.07 455.15,-185.79 448.72,-184.92 452.22,-182.36 452.22,-182.36 452.22,-182.36 448.72,-184.92 449.83,-178.53 444.42,-188.07"/>
+</g>
+<!-- ASSET -->
+<g id="node10" class="node">
+<title>ASSET</title>
+<polygon fill="#1f4e79" stroke="none" points="266.17,-205.2 266.17,-228.4 350.15,-228.4 350.15,-205.2 266.17,-205.2"/>
+<polygon fill="none" stroke="#1f4e79" points="266.17,-205.2 266.17,-228.4 350.15,-228.4 350.15,-205.2 266.17,-205.2"/>
+<text xml:space="preserve" text-anchor="start" x="289.83" y="-214.5" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">ASSET</text>
+<polygon fill="#eef3f9" stroke="none" points="266.17,-182 266.17,-205.2 350.15,-205.2 350.15,-182 266.17,-182"/>
+<polygon fill="none" stroke="#1f4e79" points="266.17,-182 266.17,-205.2 350.15,-205.2 350.15,-182 266.17,-182"/>
+<text xml:space="preserve" text-anchor="start" x="271.17" y="-189.2" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="266.17,-158.8 266.17,-182 350.15,-182 350.15,-158.8 266.17,-158.8"/>
+<polygon fill="none" stroke="#1f4e79" points="266.17,-158.8 266.17,-182 350.15,-182 350.15,-158.8 266.17,-158.8"/>
+<text xml:space="preserve" text-anchor="start" x="271.17" y="-166" font-family="Arial" font-size="11.00">FK site_id</text>
+<polygon fill="#eef3f9" stroke="none" points="266.17,-135.6 266.17,-158.8 350.15,-158.8 350.15,-135.6 266.17,-135.6"/>
+<polygon fill="none" stroke="#1f4e79" points="266.17,-135.6 266.17,-158.8 350.15,-158.8 350.15,-135.6 266.17,-135.6"/>
+<text xml:space="preserve" text-anchor="start" x="271.17" y="-142.8" font-family="Arial" font-size="11.00">FK template_id</text>
+<polygon fill="#eef3f9" stroke="none" points="266.17,-112.4 266.17,-135.6 350.15,-135.6 350.15,-112.4 266.17,-112.4"/>
+<polygon fill="none" stroke="#1f4e79" points="266.17,-112.4 266.17,-135.6 350.15,-135.6 350.15,-112.4 266.17,-112.4"/>
+<text xml:space="preserve" text-anchor="start" x="271.17" y="-119.6" font-family="Arial" font-size="11.00">qr_token_hash</text>
+</g>
+<!-- SITE&#45;&gt;ASSET -->
+<g id="edge13" class="edge">
+<title>SITE&#45;&gt;ASSET</title>
+<path fill="none" stroke="#20364d" d="M193.42,-268.32C213.12,-251.36 237.32,-230.52 258.33,-212.44"/>
+<polygon fill="#20364d" stroke="#20364d" points="193.93,-274.48 187.4,-266.9 188.92,-265.6 195.44,-273.18 193.93,-274.48"/>
+<polyline fill="none" stroke="#20364d" points="189.91,-271.35 193.69,-268.08"/>
+<polygon fill="#20364d" stroke="#20364d" points="258.38,-212.4 268.89,-209.28 262.42,-208.92 265.7,-206.09 265.7,-206.09 265.7,-206.09 262.42,-208.92 263.02,-202.46 258.38,-212.4"/>
+</g>
+<!-- SITE&#45;&gt;INSPECTION -->
+<g id="edge15" class="edge">
+<title>SITE&#45;&gt;INSPECTION</title>
+<path fill="none" stroke="#20364d" d="M194.9,-299.08C252.63,-295.73 360.25,-289.48 430.88,-285.38"/>
+<polygon fill="#20364d" stroke="#20364d" points="191.21,-304.31 190.63,-294.32 192.63,-294.21 193.21,-304.19 191.21,-304.31"/>
+<polyline fill="none" stroke="#20364d" points="189.92,-299.37 194.92,-299.08"/>
+<polygon fill="#20364d" stroke="#20364d" points="430.7,-285.39 440.95,-289.31 436.03,-285.09 440.35,-284.83 440.35,-284.83 440.35,-284.83 436.03,-285.09 440.43,-280.32 430.7,-285.39"/>
+</g>
+<!-- LOG_ENTRY -->
+<g id="node14" class="node">
+<title>LOG_ENTRY</title>
+<polygon fill="#1f4e79" stroke="none" points="461.89,-440.6 461.89,-463.8 539.12,-463.8 539.12,-440.6 461.89,-440.6"/>
+<polygon fill="none" stroke="#1f4e79" points="461.89,-440.6 461.89,-463.8 539.12,-463.8 539.12,-440.6 461.89,-440.6"/>
+<text xml:space="preserve" text-anchor="start" x="466.89" y="-449.9" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">LOG_ENTRY</text>
+<polygon fill="#eef3f9" stroke="none" points="461.89,-417.4 461.89,-440.6 539.12,-440.6 539.12,-417.4 461.89,-417.4"/>
+<polygon fill="none" stroke="#1f4e79" points="461.89,-417.4 461.89,-440.6 539.12,-440.6 539.12,-417.4 461.89,-417.4"/>
+<text xml:space="preserve" text-anchor="start" x="466.89" y="-424.6" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="461.89,-394.2 461.89,-417.4 539.12,-417.4 539.12,-394.2 461.89,-394.2"/>
+<polygon fill="none" stroke="#1f4e79" points="461.89,-394.2 461.89,-417.4 539.12,-417.4 539.12,-394.2 461.89,-394.2"/>
+<text xml:space="preserve" text-anchor="start" x="466.89" y="-401.4" font-family="Arial" font-size="11.00">FK site_id</text>
+<polygon fill="#eef3f9" stroke="none" points="461.89,-371 461.89,-394.2 539.12,-394.2 539.12,-371 461.89,-371"/>
+<polygon fill="none" stroke="#1f4e79" points="461.89,-371 461.89,-394.2 539.12,-394.2 539.12,-371 461.89,-371"/>
+<text xml:space="preserve" text-anchor="start" x="466.89" y="-378.2" font-family="Arial" font-size="11.00">FK author_id</text>
+</g>
+<!-- SITE&#45;&gt;LOG_ENTRY -->
+<g id="edge21" class="edge">
+<title>SITE&#45;&gt;LOG_ENTRY</title>
+<path fill="none" stroke="#20364d" d="M194.65,-311.47C238.51,-322.95 311.05,-342.9 372.14,-364.4 399.15,-373.9 428.7,-386.09 452.54,-396.38"/>
+<polygon fill="#20364d" stroke="#20364d" points="189.68,-315.35 192.2,-305.67 194.14,-306.17 191.62,-315.85 189.68,-315.35"/>
+<polyline fill="none" stroke="#20364d" points="189.97,-310.26 194.81,-311.52"/>
+<polygon fill="#20364d" stroke="#20364d" points="452.56,-396.39 459.94,-404.5 457.46,-398.51 461.43,-400.24 461.43,-400.24 461.43,-400.24 457.46,-398.51 463.53,-396.25 452.56,-396.39"/>
+</g>
+<!-- TEMPLATE_REVISION -->
+<g id="node6" class="node">
+<title>TEMPLATE_REVISION</title>
+<polygon fill="#1f4e79" stroke="none" points="244.18,-69.6 244.18,-92.8 372.14,-92.8 372.14,-69.6 244.18,-69.6"/>
+<polygon fill="none" stroke="#1f4e79" points="244.18,-69.6 244.18,-92.8 372.14,-92.8 372.14,-69.6 244.18,-69.6"/>
+<text xml:space="preserve" text-anchor="start" x="249.18" y="-78.9" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">TEMPLATE_REVISION</text>
+<polygon fill="#eef3f9" stroke="none" points="244.18,-46.4 244.18,-69.6 372.14,-69.6 372.14,-46.4 244.18,-46.4"/>
+<polygon fill="none" stroke="#1f4e79" points="244.18,-46.4 244.18,-69.6 372.14,-69.6 372.14,-46.4 244.18,-46.4"/>
+<text xml:space="preserve" text-anchor="start" x="249.18" y="-53.6" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="244.18,-23.2 244.18,-46.4 372.14,-46.4 372.14,-23.2 244.18,-23.2"/>
+<polygon fill="none" stroke="#1f4e79" points="244.18,-23.2 244.18,-46.4 372.14,-46.4 372.14,-23.2 244.18,-23.2"/>
+<text xml:space="preserve" text-anchor="start" x="249.18" y="-30.4" font-family="Arial" font-size="11.00">FK template_id</text>
+<polygon fill="#eef3f9" stroke="none" points="244.18,0 244.18,-23.2 372.14,-23.2 372.14,0 244.18,0"/>
+<polygon fill="none" stroke="#1f4e79" points="244.18,0 244.18,-23.2 372.14,-23.2 372.14,0 244.18,0"/>
+<text xml:space="preserve" text-anchor="start" x="249.18" y="-7.2" font-family="Arial" font-size="11.00">version</text>
+</g>
+<!-- TEMPLATE&#45;&gt;TEMPLATE_REVISION -->
+<g id="edge8" class="edge">
+<title>TEMPLATE&#45;&gt;TEMPLATE_REVISION</title>
+<path fill="none" stroke="#20364d" d="M193.74,-138.82C208.51,-126.79 225.77,-112.73 242.3,-99.25"/>
+<polygon fill="#20364d" stroke="#20364d" points="193.84,-145.2 187.52,-137.44 189.07,-136.18 195.39,-143.93 193.84,-145.2"/>
+<polyline fill="none" stroke="#20364d" points="189.91,-141.95 193.78,-138.79"/>
+<polygon fill="#20364d" stroke="#20364d" points="242.34,-99.23 252.93,-96.4 246.47,-95.86 249.83,-93.12 249.83,-93.12 249.83,-93.12 246.47,-95.86 247.25,-89.42 242.34,-99.23"/>
+</g>
+<!-- TEMPLATE&#45;&gt;ASSET -->
+<g id="edge14" class="edge">
+<title>TEMPLATE&#45;&gt;ASSET</title>
+<path fill="none" stroke="#20364d" d="M194.8,-170.4C213.52,-170.4 236.07,-170.4 256.04,-170.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="190.91,-175.4 190.91,-165.4 192.91,-165.4 192.91,-175.4 190.91,-175.4"/>
+<polyline fill="none" stroke="#20364d" points="189.91,-170.4 194.91,-170.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="255.88,-170.4 265.88,-174.9 261.21,-170.4 265.54,-170.4 265.54,-170.4 265.54,-170.4 261.21,-170.4 265.88,-165.9 255.88,-170.4"/>
+</g>
+<!-- TEMPLATE_SECTION -->
+<g id="node7" class="node">
+<title>TEMPLATE_SECTION</title>
+<polygon fill="#1f4e79" stroke="none" points="438.36,-58 438.36,-81.2 562.65,-81.2 562.65,-58 438.36,-58"/>
+<polygon fill="none" stroke="#1f4e79" points="438.36,-58 438.36,-81.2 562.65,-81.2 562.65,-58 438.36,-58"/>
+<text xml:space="preserve" text-anchor="start" x="443.36" y="-67.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">TEMPLATE_SECTION</text>
+<polygon fill="#eef3f9" stroke="none" points="438.36,-34.8 438.36,-58 562.65,-58 562.65,-34.8 438.36,-34.8"/>
+<polygon fill="none" stroke="#1f4e79" points="438.36,-34.8 438.36,-58 562.65,-58 562.65,-34.8 438.36,-34.8"/>
+<text xml:space="preserve" text-anchor="start" x="443.36" y="-42" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="438.36,-11.6 438.36,-34.8 562.65,-34.8 562.65,-11.6 438.36,-11.6"/>
+<polygon fill="none" stroke="#1f4e79" points="438.36,-11.6 438.36,-34.8 562.65,-34.8 562.65,-11.6 438.36,-11.6"/>
+<text xml:space="preserve" text-anchor="start" x="443.36" y="-18.8" font-family="Arial" font-size="11.00">FK revision_id</text>
+</g>
+<!-- TEMPLATE_REVISION&#45;&gt;TEMPLATE_SECTION -->
+<g id="edge9" class="edge">
+<title>TEMPLATE_REVISION&#45;&gt;TEMPLATE_SECTION</title>
+<path fill="none" stroke="#20364d" d="M376.83,-46.4C393.53,-46.4 411.46,-46.4 428.32,-46.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="373.02,-51.4 373.02,-41.4 375.02,-41.4 375.02,-51.4 373.02,-51.4"/>
+<polyline fill="none" stroke="#20364d" points="372.02,-46.4 377.02,-46.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="428.33,-46.4 438.33,-50.9 433.66,-46.4 437.99,-46.4 437.99,-46.4 437.99,-46.4 433.66,-46.4 438.33,-41.9 428.33,-46.4"/>
+</g>
+<!-- TEMPLATE_REVISION&#45;&gt;TEMPLATE_ASSIGNMENT -->
+<g id="edge11" class="edge">
+<title>TEMPLATE_REVISION&#45;&gt;TEMPLATE_ASSIGNMENT</title>
+<path fill="none" stroke="#20364d" d="M376.25,-82C392.1,-90.41 409.09,-99.42 425.24,-107.99"/>
+<polygon fill="#20364d" stroke="#20364d" points="370.56,-84.64 375.24,-75.8 377.01,-76.74 372.32,-85.57 370.56,-84.64"/>
+<polyline fill="none" stroke="#20364d" points="372.02,-79.75 376.43,-82.09"/>
+<polygon fill="#20364d" stroke="#20364d" points="424.98,-107.85 431.7,-116.52 429.69,-110.36 433.52,-112.39 433.52,-112.39 433.52,-112.39 429.69,-110.36 435.92,-108.57 424.98,-107.85"/>
+</g>
+<!-- TEMPLATE_ITEM -->
+<g id="node8" class="node">
+<title>TEMPLATE_ITEM</title>
+<polygon fill="#1f4e79" stroke="none" points="652.1,-58 652.1,-81.2 753.77,-81.2 753.77,-58 652.1,-58"/>
+<polygon fill="none" stroke="#1f4e79" points="652.1,-58 652.1,-81.2 753.77,-81.2 753.77,-58 652.1,-58"/>
+<text xml:space="preserve" text-anchor="start" x="657.1" y="-67.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">TEMPLATE_ITEM</text>
+<polygon fill="#eef3f9" stroke="none" points="652.1,-34.8 652.1,-58 753.77,-58 753.77,-34.8 652.1,-34.8"/>
+<polygon fill="none" stroke="#1f4e79" points="652.1,-34.8 652.1,-58 753.77,-58 753.77,-34.8 652.1,-34.8"/>
+<text xml:space="preserve" text-anchor="start" x="657.1" y="-42" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="652.1,-11.6 652.1,-34.8 753.77,-34.8 753.77,-11.6 652.1,-11.6"/>
+<polygon fill="none" stroke="#1f4e79" points="652.1,-11.6 652.1,-34.8 753.77,-34.8 753.77,-11.6 652.1,-11.6"/>
+<text xml:space="preserve" text-anchor="start" x="657.1" y="-18.8" font-family="Arial" font-size="11.00">FK section_id</text>
+</g>
+<!-- TEMPLATE_SECTION&#45;&gt;TEMPLATE_ITEM -->
+<g id="edge10" class="edge">
+<title>TEMPLATE_SECTION&#45;&gt;TEMPLATE_ITEM</title>
+<path fill="none" stroke="#20364d" d="M567.23,-46.4C591.37,-46.4 618.55,-46.4 642.15,-46.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="563.46,-51.4 563.46,-41.4 565.46,-41.4 565.46,-51.4 563.46,-51.4"/>
+<polyline fill="none" stroke="#20364d" points="562.46,-46.4 567.46,-46.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="642.03,-46.4 652.03,-50.9 647.36,-46.4 651.7,-46.4 651.7,-46.4 651.7,-46.4 647.36,-46.4 652.03,-41.9 642.03,-46.4"/>
+</g>
+<!-- ASSET&#45;&gt;INSPECTION -->
+<g id="edge17" class="edge">
+<title>ASSET&#45;&gt;INSPECTION</title>
+<path fill="none" stroke="#20364d" d="M354.1,-196.61C377.34,-210.16 406.18,-226.98 432.04,-242.06"/>
+<polygon fill="#20364d" stroke="#20364d" points="348.34,-199.04 353.38,-190.4 355.11,-191.4 350.07,-200.04 348.34,-199.04"/>
+<polyline fill="none" stroke="#20364d" points="350,-194.21 354.32,-196.73"/>
+<polygon fill="#20364d" stroke="#20364d" points="432.12,-242.1 438.49,-251.03 436.72,-244.79 440.47,-246.97 440.47,-246.97 440.47,-246.97 436.72,-244.79 443.02,-243.25 432.12,-242.1"/>
+</g>
+<!-- INSPECTION_RESPONSE -->
+<g id="node12" class="node">
+<title>INSPECTION_RESPONSE</title>
+<polygon fill="#1f4e79" stroke="none" points="630.7,-304 630.7,-327.2 775.17,-327.2 775.17,-304 630.7,-304"/>
+<polygon fill="none" stroke="#1f4e79" points="630.7,-304 630.7,-327.2 775.17,-327.2 775.17,-304 630.7,-304"/>
+<text xml:space="preserve" text-anchor="start" x="635.7" y="-313.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">INSPECTION_RESPONSE</text>
+<polygon fill="#eef3f9" stroke="none" points="630.7,-280.8 630.7,-304 775.17,-304 775.17,-280.8 630.7,-280.8"/>
+<polygon fill="none" stroke="#1f4e79" points="630.7,-280.8 630.7,-304 775.17,-304 775.17,-280.8 630.7,-280.8"/>
+<text xml:space="preserve" text-anchor="start" x="635.7" y="-288" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="630.7,-257.6 630.7,-280.8 775.17,-280.8 775.17,-257.6 630.7,-257.6"/>
+<polygon fill="none" stroke="#1f4e79" points="630.7,-257.6 630.7,-280.8 775.17,-280.8 775.17,-257.6 630.7,-257.6"/>
+<text xml:space="preserve" text-anchor="start" x="635.7" y="-264.8" font-family="Arial" font-size="11.00">FK inspection_id</text>
+</g>
+<!-- INSPECTION&#45;&gt;INSPECTION_RESPONSE -->
+<g id="edge18" class="edge">
+<title>INSPECTION&#45;&gt;INSPECTION_RESPONSE</title>
+<path fill="none" stroke="#20364d" d="M565.01,-284.89C582.7,-285.86 602.16,-286.92 620.72,-287.94"/>
+<polygon fill="#20364d" stroke="#20364d" points="560.74,-289.66 561.29,-279.67 563.29,-279.78 562.74,-289.77 560.74,-289.66"/>
+<polyline fill="none" stroke="#20364d" points="560.02,-284.61 565.01,-284.89"/>
+<polygon fill="#20364d" stroke="#20364d" points="620.6,-287.94 630.34,-292.98 625.93,-288.23 630.25,-288.47 630.25,-288.47 630.25,-288.47 625.93,-288.23 630.83,-283.99 620.6,-287.94"/>
+</g>
+<!-- INSPECTION_SIGNATURE -->
+<g id="node13" class="node">
+<title>INSPECTION_SIGNATURE</title>
+<polygon fill="#1f4e79" stroke="none" points="628.87,-214.6 628.87,-237.8 777,-237.8 777,-214.6 628.87,-214.6"/>
+<polygon fill="none" stroke="#1f4e79" points="628.87,-214.6 628.87,-237.8 777,-237.8 777,-214.6 628.87,-214.6"/>
+<text xml:space="preserve" text-anchor="start" x="633.87" y="-223.9" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">INSPECTION_SIGNATURE</text>
+<polygon fill="#eef3f9" stroke="none" points="628.87,-191.4 628.87,-214.6 777,-214.6 777,-191.4 628.87,-191.4"/>
+<polygon fill="none" stroke="#1f4e79" points="628.87,-191.4 628.87,-214.6 777,-214.6 777,-191.4 628.87,-191.4"/>
+<text xml:space="preserve" text-anchor="start" x="633.87" y="-198.6" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="628.87,-168.2 628.87,-191.4 777,-191.4 777,-168.2 628.87,-168.2"/>
+<polygon fill="none" stroke="#1f4e79" points="628.87,-168.2 628.87,-191.4 777,-191.4 777,-168.2 628.87,-168.2"/>
+<text xml:space="preserve" text-anchor="start" x="633.87" y="-175.4" font-family="Arial" font-size="11.00">FK inspection_id</text>
+<polygon fill="#eef3f9" stroke="none" points="628.87,-145 628.87,-168.2 777,-168.2 777,-145 628.87,-145"/>
+<polygon fill="none" stroke="#1f4e79" points="628.87,-145 628.87,-168.2 777,-168.2 777,-145 628.87,-145"/>
+<text xml:space="preserve" text-anchor="start" x="633.87" y="-152.2" font-family="Arial" font-size="11.00">FK signer_id</text>
+</g>
+<!-- INSPECTION&#45;&gt;INSPECTION_SIGNATURE -->
+<g id="edge19" class="edge">
+<title>INSPECTION&#45;&gt;INSPECTION_SIGNATURE</title>
+<path fill="none" stroke="#20364d" d="M564.36,-253.18C581.94,-245.28 601.3,-236.59 619.81,-228.28"/>
+<polygon fill="#20364d" stroke="#20364d" points="562.98,-259.28 558.88,-250.16 560.71,-249.34 564.8,-258.46 562.98,-259.28"/>
+<polyline fill="none" stroke="#20364d" points="560.02,-255.13 564.58,-253.08"/>
+<polygon fill="#20364d" stroke="#20364d" points="619.67,-228.34 630.64,-228.35 624.54,-226.15 628.49,-224.38 628.49,-224.38 628.49,-224.38 624.54,-226.15 626.95,-220.14 619.67,-228.34"/>
+</g>
+<!-- FINDING -->
+<g id="node15" class="node">
+<title>FINDING</title>
+<polygon fill="#1f4e79" stroke="none" points="631.6,-440.2 631.6,-463.4 774.28,-463.4 774.28,-440.2 631.6,-440.2"/>
+<polygon fill="none" stroke="#1f4e79" points="631.6,-440.2 631.6,-463.4 774.28,-463.4 774.28,-440.2 631.6,-440.2"/>
+<text xml:space="preserve" text-anchor="start" x="680.33" y="-449.5" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">FINDING</text>
+<polygon fill="#eef3f9" stroke="none" points="631.6,-417 631.6,-440.2 774.28,-440.2 774.28,-417 631.6,-417"/>
+<polygon fill="none" stroke="#1f4e79" points="631.6,-417 631.6,-440.2 774.28,-440.2 774.28,-417 631.6,-417"/>
+<text xml:space="preserve" text-anchor="start" x="636.6" y="-424.2" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="631.6,-393.8 631.6,-417 774.28,-417 774.28,-393.8 631.6,-393.8"/>
+<polygon fill="none" stroke="#1f4e79" points="631.6,-393.8 631.6,-417 774.28,-417 774.28,-393.8 631.6,-393.8"/>
+<text xml:space="preserve" text-anchor="start" x="636.6" y="-401" font-family="Arial" font-size="11.00">FK inspection_id (opcional)</text>
+<polygon fill="#eef3f9" stroke="none" points="631.6,-370.6 631.6,-393.8 774.28,-393.8 774.28,-370.6 631.6,-370.6"/>
+<polygon fill="none" stroke="#1f4e79" points="631.6,-370.6 631.6,-393.8 774.28,-393.8 774.28,-370.6 631.6,-370.6"/>
+<text xml:space="preserve" text-anchor="start" x="636.6" y="-377.8" font-family="Arial" font-size="11.00">FK log_entry_id (opcional)</text>
+<polygon fill="#eef3f9" stroke="none" points="631.6,-347.4 631.6,-370.6 774.28,-370.6 774.28,-347.4 631.6,-347.4"/>
+<polygon fill="none" stroke="#1f4e79" points="631.6,-347.4 631.6,-370.6 774.28,-370.6 774.28,-347.4 631.6,-347.4"/>
+<text xml:space="preserve" text-anchor="start" x="636.6" y="-354.6" font-family="Arial" font-size="11.00">FK assignee_id, due_date</text>
+</g>
+<!-- INSPECTION&#45;&gt;FINDING -->
+<g id="edge20" class="edge">
+<title>INSPECTION&#45;&gt;FINDING</title>
+<path fill="none" stroke="#20364d" d="M564.26,-320.22C582.81,-331.7 603.36,-344.41 622.8,-356.44"/>
+<polygon fill="#20364d" stroke="#20364d" points="558.24,-322.38 563.5,-313.87 565.2,-314.93 559.94,-323.43 558.24,-322.38"/>
+<polyline fill="none" stroke="#20364d" points="560.02,-317.6 564.27,-320.23"/>
+<polygon fill="#20364d" stroke="#20364d" points="622.86,-356.48 628.99,-365.56 627.39,-359.28 631.08,-361.56 631.08,-361.56 631.08,-361.56 627.39,-359.28 633.73,-357.91 622.86,-356.48"/>
+</g>
+<!-- ATTACHMENT -->
+<g id="node16" class="node">
+<title>ATTACHMENT</title>
+<polygon fill="#1f4e79" stroke="none" points="831,-360 831,-383.2 917.38,-383.2 917.38,-360 831,-360"/>
+<polygon fill="none" stroke="#1f4e79" points="831,-360 831,-383.2 917.38,-383.2 917.38,-360 831,-360"/>
+<text xml:space="preserve" text-anchor="start" x="836" y="-369.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">ATTACHMENT</text>
+<polygon fill="#eef3f9" stroke="none" points="831,-336.8 831,-360 917.38,-360 917.38,-336.8 831,-336.8"/>
+<polygon fill="none" stroke="#1f4e79" points="831,-336.8 831,-360 917.38,-360 917.38,-336.8 831,-336.8"/>
+<text xml:space="preserve" text-anchor="start" x="836" y="-344" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="831,-313.6 831,-336.8 917.38,-336.8 917.38,-313.6 831,-313.6"/>
+<polygon fill="none" stroke="#1f4e79" points="831,-313.6 831,-336.8 917.38,-336.8 917.38,-313.6 831,-313.6"/>
+<text xml:space="preserve" text-anchor="start" x="836" y="-320.8" font-family="Arial" font-size="11.00">dueño lógico</text>
+</g>
+<!-- INSPECTION_RESPONSE&#45;&gt;ATTACHMENT -->
+<g id="edge24" class="edge">
+<title>INSPECTION_RESPONSE&#45;&gt;ATTACHMENT</title>
+<path fill="none" stroke="#20364d" stroke-dasharray="5,2" d="M779.25,-317.32C793.45,-322.02 808.01,-326.83 821.29,-331.23"/>
+<polygon fill="#20364d" stroke="#20364d" points="774.11,-320.89 777.25,-311.39 779.15,-312.02 776.01,-321.51 774.11,-320.89"/>
+<polyline fill="none" stroke="#20364d" points="774.73,-315.82 779.48,-317.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="821.36,-331.25 829.44,-338.67 826.43,-332.93 830.54,-334.29 830.54,-334.29 830.54,-334.29 826.43,-332.93 832.27,-330.12 821.36,-331.25"/>
+</g>
+<!-- LOG_ENTRY&#45;&gt;FINDING -->
+<g id="edge22" class="edge">
+<title>LOG_ENTRY&#45;&gt;FINDING</title>
+<path fill="none" stroke="#20364d" d="M543.73,-414.87C566.32,-413.52 594.91,-411.81 621.55,-410.21"/>
+<polygon fill="#20364d" stroke="#20364d" points="540.03,-420.1 539.44,-410.12 541.43,-410 542.03,-419.98 540.03,-420.1"/>
+<polyline fill="none" stroke="#20364d" points="538.74,-415.17 543.73,-414.87"/>
+<polygon fill="#20364d" stroke="#20364d" points="621.33,-410.23 631.58,-414.12 626.65,-409.91 630.98,-409.65 630.98,-409.65 630.98,-409.65 626.65,-409.91 631.04,-405.14 621.33,-410.23"/>
+</g>
+<!-- FINDING&#45;&gt;ATTACHMENT -->
+<g id="edge23" class="edge">
+<title>FINDING&#45;&gt;ATTACHMENT</title>
+<path fill="none" stroke="#20364d" stroke-dasharray="5,2" d="M778.82,-380.18C793.34,-375.29 808.24,-370.27 821.8,-365.71"/>
+<polygon fill="#20364d" stroke="#20364d" points="776.79,-386.14 773.6,-376.66 775.49,-376.03 778.68,-385.5 776.79,-386.14"/>
+<polyline fill="none" stroke="#20364d" points="774.24,-381.72 778.98,-380.13"/>
+<polygon fill="#20364d" stroke="#20364d" points="821.61,-365.77 832.52,-366.84 826.67,-364.07 830.77,-362.69 830.77,-362.69 830.77,-362.69 826.67,-364.07 829.65,-358.31 821.61,-365.77"/>
+</g>
+<!-- CONFLICT_RECORD -->
+<g id="node18" class="node">
+<title>CONFLICT_RECORD</title>
+<polygon fill="#1f4e79" stroke="none" points="440.81,-553 440.81,-576.2 560.2,-576.2 560.2,-553 440.81,-553"/>
+<polygon fill="none" stroke="#1f4e79" points="440.81,-553 440.81,-576.2 560.2,-576.2 560.2,-553 440.81,-553"/>
+<text xml:space="preserve" text-anchor="start" x="445.81" y="-562.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">CONFLICT_RECORD</text>
+<polygon fill="#eef3f9" stroke="none" points="440.81,-529.8 440.81,-553 560.2,-553 560.2,-529.8 440.81,-529.8"/>
+<polygon fill="none" stroke="#1f4e79" points="440.81,-529.8 440.81,-553 560.2,-553 560.2,-529.8 440.81,-529.8"/>
+<text xml:space="preserve" text-anchor="start" x="445.81" y="-537" font-family="Arial" font-size="11.00">PK id</text>
+<polygon fill="#eef3f9" stroke="none" points="440.81,-506.6 440.81,-529.8 560.2,-529.8 560.2,-506.6 440.81,-506.6"/>
+<polygon fill="none" stroke="#1f4e79" points="440.81,-506.6 440.81,-529.8 560.2,-529.8 560.2,-506.6 440.81,-506.6"/>
+<text xml:space="preserve" text-anchor="start" x="445.81" y="-513.8" font-family="Arial" font-size="11.00">FK sync_log_id</text>
+</g>
+<!-- SYNC_LOG&#45;&gt;CONFLICT_RECORD -->
+<g id="edge7" class="edge">
+<title>SYNC_LOG&#45;&gt;CONFLICT_RECORD</title>
+<path fill="none" stroke="#20364d" d="M348.08,-541.4C371.93,-541.4 403.14,-541.4 431.02,-541.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="344.19,-546.4 344.19,-536.4 346.19,-536.4 346.19,-546.4 344.19,-546.4"/>
+<polyline fill="none" stroke="#20364d" points="343.19,-541.4 348.19,-541.4"/>
+<polygon fill="#20364d" stroke="#20364d" points="430.79,-541.4 440.79,-545.9 436.12,-541.4 440.46,-541.4 440.46,-541.4 440.46,-541.4 436.12,-541.4 440.79,-536.9 430.79,-541.4"/>
+</g>
+</g>
+</svg>

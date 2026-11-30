@@ -1,1 +1,224 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="805" viewBox="0 0 1400 805"><defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#20364d"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="40" y="48" text-anchor="start" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#142b45">Dominio y servicios principales</text><text x="40" y="77" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#526579">Relaciones vigentes de captura, sincronización y supervisión · UUIDv7 y RLS</text><rect x="40" y="125" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="40" y="125" width="6" height="180" rx="3" fill="#137c78"/><text x="58" y="152" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">Inspección</text><text x="58" y="178" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">UUIDv7 · faena · plantilla/revisión</text><text x="58" y="200" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">activo QR opcional · estado · respuestas</text><rect x="40" y="355" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="40" y="355" width="6" height="180" rx="3" fill="#d08a29"/><text x="58" y="382" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">Hallazgo</text><text x="58" y="408" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">severidad · evidencia · estado</text><text x="58" y="430" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">responsable · plazo · avance · cierre</text><rect x="40" y="585" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="40" y="585" width="6" height="180" rx="3" fill="#42627f"/><text x="58" y="612" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">Bitácora</text><text x="58" y="638" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">faena · autor · turno · alerta</text><text x="58" y="660" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">puede originar un hallazgo enlazado</text><rect x="500" y="125" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="500" y="125" width="6" height="180" rx="3" fill="#137c78"/><text x="518" y="152" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">Outbox local</text><text x="518" y="178" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">inspection · response · finding · log_entry</text><text x="518" y="200" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">attachment · inspection_signature</text><rect x="500" y="355" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="500" y="355" width="6" height="180" rx="3" fill="#137c78"/><text x="518" y="382" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">SyncService</text><text x="518" y="408" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">validar tenant y dependencias</text><text x="518" y="430" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">upsert idempotente + LWW auditable</text><rect x="500" y="585" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="500" y="585" width="6" height="180" rx="3" fill="#42627f"/><text x="518" y="612" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">DashboardService</text><text x="518" y="638" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">evidencia · métricas · gestión</text><text x="518" y="660" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">exportación · resumen IA opcional</text><rect x="960" y="125" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="960" y="125" width="6" height="180" rx="3" fill="#42627f"/><text x="978" y="152" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">Plantilla publicada</text><text x="978" y="178" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">revisión inmutable</text><text x="978" y="200" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">asignación por faena y rol</text><rect x="960" y="355" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="960" y="355" width="6" height="180" rx="3" fill="#d08a29"/><text x="978" y="382" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">ConflictRecord</text><text x="978" y="408" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">winner + loser conservados</text><text x="978" y="430" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">revisión supervisora auditada</text><rect x="960" y="585" width="400" height="180" rx="11" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.5"/><rect x="960" y="585" width="6" height="180" rx="3" fill="#d08a29"/><text x="978" y="612" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142b45">Firma de inspección</text><text x="978" y="638" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">rol · trazos · hash · fecha</text><text x="978" y="660" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#344b61">registro append-only</text><line x1="440" y1="445" x2="500" y2="445" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="470" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#20364d">encola</text><line x1="900" y1="445" x2="960" y2="445" stroke="#20364d" stroke-width="2" marker-end="url(#a)"/><text x="930" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#20364d">procesa</text></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 16.1.0 (0)
+ -->
+<!-- Pages: 1 -->
+<svg width="921pt" height="565pt"
+ viewBox="0.00 0.00 921.00 565.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 561.2)">
+<polygon fill="white" stroke="none" points="-4,4 -4,-561.2 917.33,-561.2 917.33,4 -4,4"/>
+<!-- I -->
+<g id="node1" class="node">
+<title>I</title>
+<polygon fill="#1f4e79" stroke="none" points="796.78,-347.2 796.78,-379.2 913.33,-379.2 913.33,-347.2 796.78,-347.2"/>
+<polygon fill="none" stroke="#1f4e79" points="796.78,-347.2 796.78,-379.2 913.33,-379.2 913.33,-347.2 796.78,-347.2"/>
+<text xml:space="preserve" text-anchor="start" x="837.29" y="-366.1" font-family="Arial" font-size="9.00" fill="white">tipo local</text>
+<text xml:space="preserve" text-anchor="start" x="815.94" y="-355.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">InspectionRow</text>
+<polygon fill="#eef3f9" stroke="none" points="796.78,-269.2 796.78,-347.2 913.33,-347.2 913.33,-269.2 796.78,-269.2"/>
+<polygon fill="none" stroke="#1f4e79" points="796.78,-269.2 796.78,-347.2 913.33,-347.2 913.33,-269.2 796.78,-269.2"/>
+<text xml:space="preserve" text-anchor="start" x="802.78" y="-330.2" font-family="Arial" font-size="11.00">id: string (UUIDv7)</text>
+<text xml:space="preserve" text-anchor="start" x="802.78" y="-317" font-family="Arial" font-size="11.00">siteId, templateId</text>
+<text xml:space="preserve" text-anchor="start" x="802.78" y="-303.8" font-family="Arial" font-size="11.00">templateRevisionId</text>
+<text xml:space="preserve" text-anchor="start" x="802.78" y="-290.6" font-family="Arial" font-size="11.00">executedBy, status</text>
+<text xml:space="preserve" text-anchor="start" x="802.78" y="-277.4" font-family="Arial" font-size="11.00">assetId, clientVersion</text>
+</g>
+<!-- SS -->
+<g id="node5" class="node">
+<title>SS</title>
+<polygon fill="#1f4e79" stroke="none" points="579.52,-179 579.52,-211 690.59,-211 690.59,-179 579.52,-179"/>
+<polygon fill="none" stroke="#1f4e79" points="579.52,-179 579.52,-211 690.59,-211 690.59,-179 579.52,-179"/>
+<text xml:space="preserve" text-anchor="start" x="604.04" y="-197.9" font-family="Arial" font-size="9.00" fill="white">servicio NestJS</text>
+<text xml:space="preserve" text-anchor="start" x="602.33" y="-187.1" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">SyncService</text>
+<polygon fill="#eef3f9" stroke="none" points="579.52,-153.8 579.52,-179 690.59,-179 690.59,-153.8 579.52,-153.8"/>
+<polygon fill="none" stroke="#1f4e79" points="579.52,-153.8 579.52,-179 690.59,-179 690.59,-153.8 579.52,-153.8"/>
+<text xml:space="preserve" text-anchor="start" x="585.52" y="-162" font-family="Arial" font-size="11.00">ingesta idempotente</text>
+<polygon fill="white" stroke="none" points="579.52,-115.4 579.52,-153.8 690.59,-153.8 690.59,-115.4 579.52,-115.4"/>
+<polygon fill="none" stroke="#1f4e79" points="579.52,-115.4 579.52,-153.8 690.59,-153.8 690.59,-115.4 579.52,-115.4"/>
+<text xml:space="preserve" text-anchor="start" x="585.52" y="-136.8" font-family="Arial" font-size="11.00">batch()</text>
+<text xml:space="preserve" text-anchor="start" x="585.52" y="-123.6" font-family="Arial" font-size="11.00">listConflicts()</text>
+</g>
+<!-- I&#45;&gt;SS -->
+<!-- O -->
+<g id="node2" class="node">
+<title>O</title>
+<polygon fill="#1f4e79" stroke="none" points="660.89,-340.6 660.89,-372.6 765.21,-372.6 765.21,-340.6 660.89,-340.6"/>
+<polygon fill="none" stroke="#1f4e79" points="660.89,-340.6 660.89,-372.6 765.21,-372.6 765.21,-340.6 660.89,-340.6"/>
+<text xml:space="preserve" text-anchor="start" x="695.29" y="-359.5" font-family="Arial" font-size="9.00" fill="white">tipo local</text>
+<text xml:space="preserve" text-anchor="start" x="682.2" y="-348.7" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">OutboxRow</text>
+<polygon fill="#eef3f9" stroke="none" points="660.89,-275.8 660.89,-340.6 765.21,-340.6 765.21,-275.8 660.89,-275.8"/>
+<polygon fill="none" stroke="#1f4e79" points="660.89,-275.8 660.89,-340.6 765.21,-340.6 765.21,-275.8 660.89,-275.8"/>
+<text xml:space="preserve" text-anchor="start" x="666.89" y="-323.6" font-family="Arial" font-size="11.00">entityType, entityId</text>
+<text xml:space="preserve" text-anchor="start" x="666.89" y="-310.4" font-family="Arial" font-size="11.00">batchOrder, status</text>
+<text xml:space="preserve" text-anchor="start" x="666.89" y="-297.2" font-family="Arial" font-size="11.00">retries, lastError</text>
+<text xml:space="preserve" text-anchor="start" x="666.89" y="-284" font-family="Arial" font-size="11.00">tenantId, userId</text>
+</g>
+<!-- DB -->
+<g id="node3" class="node">
+<title>DB</title>
+<polygon fill="#1f4e79" stroke="none" points="700.58,-525.2 700.58,-557.2 827.52,-557.2 827.52,-525.2 700.58,-525.2"/>
+<polygon fill="none" stroke="#1f4e79" points="700.58,-525.2 700.58,-557.2 827.52,-557.2 827.52,-525.2 700.58,-525.2"/>
+<text xml:space="preserve" text-anchor="start" x="749.3" y="-544.1" font-family="Arial" font-size="9.00" fill="white">módulo</text>
+<text xml:space="preserve" text-anchor="start" x="750.91" y="-533.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">db.ts</text>
+<polygon fill="#eef3f9" stroke="none" points="700.58,-500 700.58,-525.2 827.52,-525.2 827.52,-500 700.58,-500"/>
+<polygon fill="none" stroke="#1f4e79" points="700.58,-500 700.58,-525.2 827.52,-525.2 827.52,-500 700.58,-500"/>
+<text xml:space="preserve" text-anchor="start" x="706.58" y="-508.2" font-family="Arial" font-size="11.00">IndexedDB (Dexie)</text>
+<polygon fill="white" stroke="none" points="700.58,-435.2 700.58,-500 827.52,-500 827.52,-435.2 700.58,-435.2"/>
+<polygon fill="none" stroke="#1f4e79" points="700.58,-435.2 700.58,-500 827.52,-500 827.52,-435.2 700.58,-435.2"/>
+<text xml:space="preserve" text-anchor="start" x="706.58" y="-483" font-family="Arial" font-size="11.00">ensureDraftInspection()</text>
+<text xml:space="preserve" text-anchor="start" x="706.58" y="-469.8" font-family="Arial" font-size="11.00">upsertResponse()</text>
+<text xml:space="preserve" text-anchor="start" x="706.58" y="-456.6" font-family="Arial" font-size="11.00">submitInspection()</text>
+<text xml:space="preserve" text-anchor="start" x="706.58" y="-443.4" font-family="Arial" font-size="11.00">addLogEntry()</text>
+</g>
+<!-- DB&#45;&gt;I -->
+<g id="edge1" class="edge">
+<title>DB&#45;&gt;I</title>
+<path fill="none" stroke="#20364d" d="M796.14,-435.26C804.19,-420.21 812.87,-404 821.02,-388.77"/>
+<polygon fill="#20364d" stroke="#20364d" points="823.94,-390.73 825.58,-380.27 817.77,-387.43 823.94,-390.73"/>
+<text xml:space="preserve" text-anchor="middle" x="829.79" y="-404.2" font-family="Arial" font-size="10.00" fill="#20364d">persiste</text>
+</g>
+<!-- DB&#45;&gt;O -->
+<g id="edge2" class="edge">
+<title>DB&#45;&gt;O</title>
+<path fill="none" stroke="#20364d" d="M746.07,-435.26C741.01,-418.4 735.52,-400.1 730.5,-383.35"/>
+<polygon fill="#20364d" stroke="#20364d" points="733.93,-382.61 727.7,-374.04 727.23,-384.63 733.93,-382.61"/>
+<text xml:space="preserve" text-anchor="middle" x="753.29" y="-404.2" font-family="Arial" font-size="10.00" fill="#20364d">encola</text>
+</g>
+<!-- SY -->
+<g id="node4" class="node">
+<title>SY</title>
+<polygon fill="#1f4e79" stroke="none" points="502.05,-518.6 502.05,-550.6 654.05,-550.6 654.05,-518.6 502.05,-518.6"/>
+<polygon fill="none" stroke="#1f4e79" points="502.05,-518.6 502.05,-550.6 654.05,-550.6 654.05,-518.6 502.05,-518.6"/>
+<text xml:space="preserve" text-anchor="start" x="563.3" y="-537.5" font-family="Arial" font-size="9.00" fill="white">módulo</text>
+<text xml:space="preserve" text-anchor="start" x="559.1" y="-526.7" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">sync.ts</text>
+<polygon fill="#eef3f9" stroke="none" points="502.05,-493.4 502.05,-518.6 654.05,-518.6 654.05,-493.4 502.05,-493.4"/>
+<polygon fill="none" stroke="#1f4e79" points="502.05,-493.4 502.05,-518.6 654.05,-518.6 654.05,-493.4 502.05,-493.4"/>
+<text xml:space="preserve" text-anchor="start" x="508.05" y="-501.6" font-family="Arial" font-size="11.00">worker de la cola</text>
+<polygon fill="white" stroke="none" points="502.05,-441.8 502.05,-493.4 654.05,-493.4 654.05,-441.8 502.05,-441.8"/>
+<polygon fill="none" stroke="#1f4e79" points="502.05,-441.8 502.05,-493.4 654.05,-493.4 654.05,-441.8 502.05,-441.8"/>
+<text xml:space="preserve" text-anchor="start" x="508.05" y="-476.4" font-family="Arial" font-size="11.00">sincronizarCola()</text>
+<text xml:space="preserve" text-anchor="start" x="508.05" y="-463.2" font-family="Arial" font-size="11.00">setSincronizacionPermitida()</text>
+<text xml:space="preserve" text-anchor="start" x="508.05" y="-450" font-family="Arial" font-size="11.00">backoffMs()</text>
+</g>
+<!-- SY&#45;&gt;O -->
+<g id="edge3" class="edge">
+<title>SY&#45;&gt;O</title>
+<path fill="none" stroke="#20364d" d="M620.4,-441.88C635.69,-422.62 652.98,-400.84 668.46,-381.35"/>
+<polygon fill="#20364d" stroke="#20364d" points="671.01,-383.77 674.49,-373.76 665.53,-379.42 671.01,-383.77"/>
+<text xml:space="preserve" text-anchor="middle" x="669.89" y="-404.2" font-family="Arial" font-size="10.00" fill="#20364d">consume</text>
+</g>
+<!-- SY&#45;&gt;SS -->
+<g id="edge4" class="edge">
+<title>SY&#45;&gt;SS</title>
+<path fill="none" stroke="#20364d" d="M564.52,-441.9C555.1,-395.31 547.04,-326.35 564.47,-269.2 569.72,-251.97 578.85,-235.01 588.83,-219.91"/>
+<polygon fill="#20364d" stroke="#20364d" points="591.48,-222.23 594.27,-212.01 585.71,-218.26 591.48,-222.23"/>
+<text xml:space="preserve" text-anchor="middle" x="604.76" y="-321.2" font-family="Arial" font-size="10.00" fill="#20364d">POST /sync/batch</text>
+</g>
+<!-- DBS -->
+<g id="node10" class="node">
+<title>DBS</title>
+<polygon fill="#1f4e79" stroke="none" points="286.82,-25.2 286.82,-57.2 441.28,-57.2 441.28,-25.2 286.82,-25.2"/>
+<polygon fill="none" stroke="#1f4e79" points="286.82,-25.2 286.82,-57.2 441.28,-57.2 441.28,-25.2 286.82,-25.2"/>
+<text xml:space="preserve" text-anchor="start" x="333.04" y="-44.1" font-family="Arial" font-size="9.00" fill="white">servicio NestJS</text>
+<text xml:space="preserve" text-anchor="start" x="337.15" y="-33.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">DbService</text>
+<polygon fill="#eef3f9" stroke="none" points="286.82,0 286.82,-25.2 441.28,-25.2 441.28,0 286.82,0"/>
+<polygon fill="none" stroke="#1f4e79" points="286.82,0 286.82,-25.2 441.28,-25.2 441.28,0 286.82,0"/>
+<text xml:space="preserve" text-anchor="start" x="292.82" y="-8.2" font-family="Arial" font-size="11.00">transacción con tenant (RLS)</text>
+</g>
+<!-- SS&#45;&gt;DBS -->
+<g id="edge5" class="edge">
+<title>SS&#45;&gt;DBS</title>
+<path fill="none" stroke="#20364d" stroke-dasharray="5,2" d="M583.88,-115.43C577.44,-110.62 570.76,-106.08 564.05,-102.2 529.14,-81.98 487.61,-65.8 451.47,-53.89"/>
+<polygon fill="#20364d" stroke="#20364d" points="442.1,-50.86 453,-49.66 445.7,-52.03 451.61,-53.94 451.61,-53.94 451.61,-53.94 445.7,-52.03 450.23,-58.22 442.1,-50.86"/>
+</g>
+<!-- SV -->
+<g id="node6" class="node">
+<title>SV</title>
+<polygon fill="#1f4e79" stroke="none" points="0,-192.2 0,-224.2 114.1,-224.2 114.1,-192.2 0,-192.2"/>
+<polygon fill="none" stroke="#1f4e79" points="0,-192.2 0,-224.2 114.1,-224.2 114.1,-192.2 0,-192.2"/>
+<text xml:space="preserve" text-anchor="start" x="26.04" y="-211.1" font-family="Arial" font-size="9.00" fill="white">servicio NestJS</text>
+<text xml:space="preserve" text-anchor="start" x="6" y="-200.3" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">SupervisionService</text>
+<polygon fill="#eef3f9" stroke="none" points="0,-167 0,-192.2 114.1,-192.2 114.1,-167 0,-167"/>
+<polygon fill="none" stroke="#1f4e79" points="0,-167 0,-192.2 114.1,-192.2 114.1,-167 0,-167"/>
+<text xml:space="preserve" text-anchor="start" x="6" y="-175.2" font-family="Arial" font-size="11.00">revisión y hallazgos</text>
+<polygon fill="white" stroke="none" points="0,-102.2 0,-167 114.1,-167 114.1,-102.2 0,-102.2"/>
+<polygon fill="none" stroke="#1f4e79" points="0,-102.2 0,-167 114.1,-167 114.1,-102.2 0,-102.2"/>
+<text xml:space="preserve" text-anchor="start" x="6" y="-150" font-family="Arial" font-size="11.00">revisarInspeccion()</text>
+<text xml:space="preserve" text-anchor="start" x="6" y="-136.8" font-family="Arial" font-size="11.00">cofirmarInspeccion()</text>
+<text xml:space="preserve" text-anchor="start" x="6" y="-123.6" font-family="Arial" font-size="11.00">gestionarHallazgo()</text>
+<text xml:space="preserve" text-anchor="start" x="6" y="-110.4" font-family="Arial" font-size="11.00">avanzarHallazgo()</text>
+</g>
+<!-- SV&#45;&gt;DBS -->
+<g id="edge6" class="edge">
+<title>SV&#45;&gt;DBS</title>
+<path fill="none" stroke="#20364d" stroke-dasharray="5,2" d="M113.77,-112.21C119.1,-108.56 124.56,-105.16 130.05,-102.2 175.72,-77.58 230.99,-59.94 276.35,-48.22"/>
+<polygon fill="#20364d" stroke="#20364d" points="285.87,-45.81 277.28,-52.62 282.21,-46.74 276.18,-48.26 276.18,-48.26 276.18,-48.26 282.21,-46.74 275.07,-43.9 285.87,-45.81"/>
+</g>
+<!-- DS -->
+<g id="node7" class="node">
+<title>DS</title>
+<polygon fill="#1f4e79" stroke="none" points="146.33,-185.6 146.33,-217.6 267.78,-217.6 267.78,-185.6 146.33,-185.6"/>
+<polygon fill="none" stroke="#1f4e79" points="146.33,-185.6 146.33,-217.6 267.78,-217.6 267.78,-185.6 146.33,-185.6"/>
+<text xml:space="preserve" text-anchor="start" x="176.04" y="-204.5" font-family="Arial" font-size="9.00" fill="white">servicio NestJS</text>
+<text xml:space="preserve" text-anchor="start" x="158.75" y="-193.7" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">DashboardService</text>
+<polygon fill="#eef3f9" stroke="none" points="146.33,-160.4 146.33,-185.6 267.78,-185.6 267.78,-160.4 146.33,-160.4"/>
+<polygon fill="none" stroke="#1f4e79" points="146.33,-160.4 146.33,-185.6 267.78,-185.6 267.78,-160.4 146.33,-160.4"/>
+<text xml:space="preserve" text-anchor="start" x="152.33" y="-168.6" font-family="Arial" font-size="11.00">consultas de Gerencia</text>
+<polygon fill="white" stroke="none" points="146.33,-108.8 146.33,-160.4 267.78,-160.4 267.78,-108.8 146.33,-108.8"/>
+<polygon fill="none" stroke="#1f4e79" points="146.33,-108.8 146.33,-160.4 267.78,-160.4 267.78,-108.8 146.33,-108.8"/>
+<text xml:space="preserve" text-anchor="start" x="152.33" y="-143.4" font-family="Arial" font-size="11.00">summary()</text>
+<text xml:space="preserve" text-anchor="start" x="152.33" y="-130.2" font-family="Arial" font-size="11.00">findings()</text>
+<text xml:space="preserve" text-anchor="start" x="152.33" y="-117" font-family="Arial" font-size="11.00">bitacora()</text>
+</g>
+<!-- DS&#45;&gt;DBS -->
+<g id="edge7" class="edge">
+<title>DS&#45;&gt;DBS</title>
+<path fill="none" stroke="#20364d" stroke-dasharray="5,2" d="M267.75,-110.93C286.27,-95.29 306.18,-78.48 323.07,-64.22"/>
+<polygon fill="#20364d" stroke="#20364d" points="330.67,-57.8 325.93,-67.69 327.78,-60.24 323.03,-64.25 323.03,-64.25 323.03,-64.25 327.78,-60.24 320.12,-60.81 330.67,-57.8"/>
+</g>
+<!-- TS -->
+<g id="node8" class="node">
+<title>TS</title>
+<polygon fill="#1f4e79" stroke="none" points="299.67,-185.6 299.67,-217.6 428.44,-217.6 428.44,-185.6 299.67,-185.6"/>
+<polygon fill="none" stroke="#1f4e79" points="299.67,-185.6 299.67,-217.6 428.44,-217.6 428.44,-185.6 299.67,-185.6"/>
+<text xml:space="preserve" text-anchor="start" x="333.04" y="-204.5" font-family="Arial" font-size="9.00" fill="white">servicio NestJS</text>
+<text xml:space="preserve" text-anchor="start" x="317.28" y="-193.7" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">TemplatesService</text>
+<polygon fill="#eef3f9" stroke="none" points="299.67,-160.4 299.67,-185.6 428.44,-185.6 428.44,-160.4 299.67,-160.4"/>
+<polygon fill="none" stroke="#1f4e79" points="299.67,-160.4 299.67,-185.6 428.44,-185.6 428.44,-160.4 299.67,-160.4"/>
+<text xml:space="preserve" text-anchor="start" x="305.67" y="-168.6" font-family="Arial" font-size="11.00">formularios versionados</text>
+<polygon fill="white" stroke="none" points="299.67,-108.8 299.67,-160.4 428.44,-160.4 428.44,-108.8 299.67,-108.8"/>
+<polygon fill="none" stroke="#1f4e79" points="299.67,-108.8 299.67,-160.4 428.44,-160.4 428.44,-108.8 299.67,-108.8"/>
+<text xml:space="preserve" text-anchor="start" x="305.67" y="-143.4" font-family="Arial" font-size="11.00">createDraftRevision()</text>
+<text xml:space="preserve" text-anchor="start" x="305.67" y="-130.2" font-family="Arial" font-size="11.00">publishRevision()</text>
+<text xml:space="preserve" text-anchor="start" x="305.67" y="-117" font-family="Arial" font-size="11.00">assignTemplate()</text>
+</g>
+<!-- TS&#45;&gt;DBS -->
+<g id="edge8" class="edge">
+<title>TS&#45;&gt;DBS</title>
+<path fill="none" stroke="#20364d" stroke-dasharray="5,2" d="M364.05,-109.03C364.05,-95.35 364.05,-80.89 364.05,-68.11"/>
+<polygon fill="#20364d" stroke="#20364d" points="364.05,-58.14 368.55,-68.14 364.05,-61.92 364.05,-68.14 364.05,-68.14 364.05,-68.14 364.05,-61.92 359.55,-68.14 364.05,-58.14"/>
+</g>
+<!-- AS -->
+<g id="node9" class="node">
+<title>AS</title>
+<polygon fill="#1f4e79" stroke="none" points="460.44,-185.6 460.44,-217.6 547.66,-217.6 547.66,-185.6 460.44,-185.6"/>
+<polygon fill="none" stroke="#1f4e79" points="460.44,-185.6 460.44,-217.6 547.66,-217.6 547.66,-185.6 460.44,-185.6"/>
+<text xml:space="preserve" text-anchor="start" x="473.04" y="-204.5" font-family="Arial" font-size="9.00" fill="white">servicio NestJS</text>
+<text xml:space="preserve" text-anchor="start" x="466.44" y="-193.7" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">AssetsService</text>
+<polygon fill="#eef3f9" stroke="none" points="460.44,-160.4 460.44,-185.6 547.66,-185.6 547.66,-160.4 460.44,-160.4"/>
+<polygon fill="none" stroke="#1f4e79" points="460.44,-160.4 460.44,-185.6 547.66,-185.6 547.66,-160.4 460.44,-160.4"/>
+<text xml:space="preserve" text-anchor="start" x="466.44" y="-168.6" font-family="Arial" font-size="11.00">activos y QR</text>
+<polygon fill="white" stroke="none" points="460.44,-108.8 460.44,-160.4 547.66,-160.4 547.66,-108.8 460.44,-108.8"/>
+<polygon fill="none" stroke="#1f4e79" points="460.44,-108.8 460.44,-160.4 547.66,-160.4 547.66,-108.8 460.44,-108.8"/>
+<text xml:space="preserve" text-anchor="start" x="466.44" y="-143.4" font-family="Arial" font-size="11.00">crear()</text>
+<text xml:space="preserve" text-anchor="start" x="466.44" y="-130.2" font-family="Arial" font-size="11.00">regenerar()</text>
+<text xml:space="preserve" text-anchor="start" x="466.44" y="-117" font-family="Arial" font-size="11.00">resolver()</text>
+</g>
+<!-- AS&#45;&gt;DBS -->
+<g id="edge9" class="edge">
+<title>AS&#45;&gt;DBS</title>
+<path fill="none" stroke="#20364d" stroke-dasharray="5,2" d="M460.71,-118.36C455.15,-112.88 449.49,-107.38 444.05,-102.2 431.02,-89.78 416.51,-76.47 403.47,-64.68"/>
+<polygon fill="#20364d" stroke="#20364d" points="396.05,-58 406.49,-61.35 398.86,-60.53 403.48,-64.69 403.48,-64.69 403.48,-64.69 398.86,-60.53 400.47,-68.03 396.05,-58"/>
+</g>
+</g>
+</svg>
