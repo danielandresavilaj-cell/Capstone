@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-CL" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- TSK-OFF-020: en la PWA de terreno el pinch zoom dejaba la vista con
+         márgenes y encabezados fuera de escala. Se fija la escala: los
+         controles ya cumplen 44 px y los campos usan 16 px para seguir siendo
+         operables sin depender del zoom del navegador. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e0f11" />
+    <!-- TSK-OFF-005: fija el tema claro/oscuro antes del primer pintado (archivo
+         propio, compatible con la CSP `script-src 'self'`). -->
+    <script src="/tema-inicial.js"></script>
+    <link rel="icon" type="image/png" href="/pwa-192.png" />
+    <link rel="apple-touch-icon" href="/pwa-192.png" />
+    <title>Terreno Conectado — Datos al día donde no hay señal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- NFR-07: la hoja de fuentes NO debe bloquear el primer pintado. Se carga
+         con `media="print"` y se promueve a `all` al terminar: el texto pinta ya
+         con la tipografía de respaldo (display=swap) y el service worker la deja
+         en caché para las próximas visitas sin red. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      />
+    </noscript>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

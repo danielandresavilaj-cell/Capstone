@@ -1,0 +1,45 @@
+{
+  "name": "terreno-conectado",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Plataforma SaaS offline-first de captura de datos operacionales para faenas mineras y obras (monorepo)",
+  "workspaces": [
+    "shared",
+    "frontend",
+    "backend",
+    "infra"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "dev:frontend": "npm run dev --workspace @terreno/frontend",
+    "dev:backend": "npm run start:dev --workspace @terreno/backend",
+    "e2e": "node frontend/e2e/run.mjs",
+    "e2e:stack": "node frontend/e2e/stack.mjs up",
+    "perf": "node frontend/scripts/check-lighthouse.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@playwright/test": "^1.64.0",
+    "chrome-launcher": "^1.2.2",
+    "cross-env": "^10.1.0",
+    "esbuild": "^0.25.12",
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0",
+    "lighthouse": "^13.5.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.18.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "@nestjs/core@12.1.3": true,
+    "fsevents@2.3.3": true,
+    "@swc/core@1.16.13": true
+  }
+}

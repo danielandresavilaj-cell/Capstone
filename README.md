@@ -2,7 +2,7 @@
 
 **Asignatura:** Capstone (PTY4614) · **Escuela:** Informática y Telecomunicaciones · **Carrera:** Ingeniería en Informática · **Sede:** Alameda
 
-Este repositorio contiene **todas las evidencias documentales** del proceso de Portafolio de Título, organizadas por fase según la estructura entregada por la asignatura. El proyecto en sí (código, especificaciones y documentación técnica) vive en el repositorio [terreno-conectado](https://github.com/danielandresavilaj-cell/terreno-conectado).
+Este repositorio contiene las **evidencias documentales** del proceso de Portafolio de Título, organizadas por fase según la estructura entregada por la asignatura, junto con una copia fechada del **código fuente** ([`src/`](src/LEEME.md)) y de la **configuración de Docker** ([`maquinasVirtuales/`](maquinasVirtuales/LEEME.md)). El desarrollo y su historial viven en el repositorio [terreno-conectado](https://github.com/danielandresavilaj-cell/terreno-conectado).
 
 ---
 
@@ -37,15 +37,14 @@ Plataforma **SaaS offline-first** de captura de datos operacionales para la indu
 
 ## 4. Instrucciones para ejecutar el proyecto localmente
 
-El código del proyecto **no se encuentra en este repositorio** (aquí solo hay documentos). Para ejecutarlo:
+El código está en [`src/`](src/LEEME.md) (copia de la v1.4) y en el repositorio de desarrollo. Con Node.js 22.12 o superior y Docker activo:
 
 ```sh
-git clone https://github.com/danielandresavilaj-cell/terreno-conectado.git
-cd terreno-conectado
+cd src
 npm ci
 ```
 
-Configurar `.env` local desde su plantilla, levantar PostgreSQL, migrar y sembrar según la [guía de aplicación de Fase 2](Fase%202/Evidencias%20Proyecto/Sistema/Aplicacion/README.md). El código usa npm workspaces. El producto está publicado en https://terrenoconectado.cl (la app en https://terrenoconectado.cl/app/).
+Configurar `.env` local desde su plantilla, levantar PostgreSQL, migrar y sembrar según la [guía de `src/`](src/LEEME.md). El código usa npm workspaces. El producto está publicado en https://terrenoconectado.cl (la app en https://terrenoconectado.cl/app/).
 
 
 | Servicio | URL |
@@ -140,16 +139,18 @@ Capstone/
 │   │   ├── Carta_GANTT.jpeg
 │   │   └── PLANILLA DE EVALUACIÓN FASE 1.xlsx
 │   └── Evidencias Individuales/        → 1.1, 1.2, 1.3 por integrante
-├── Fase 2/  ← EVIDENCIAS AL CORTE 16-10-2026 · DOCUMENTOS ÁGILES ACTUALIZADOS AL 18-11-2026
+├── Fase 2/  ← EVIDENCIAS AL CORTE 16-10-2026 · DOCUMENTOS ÁGILES AL 18-11-2026 · 2.6 Y DISEÑO AL 30-11-2026
 │   ├── Evidencias Grupales/            → 2.4, 2.6
 │   ├── Evidencias Individuales/        → 2.1 por integrante
 │   ├── Evidencias Proyecto (version Agil)/   → 01 Product Vision, 02 Product Backlog, 03 Sprint Backlog,
 │   │                                          04 Definition of Done, 05 Diseño, 06 Retrospectivas
 │   └── Evidencias Proyecto/ → Presentación, documentación y sistema
-└── Fase 3/  ← CIERRE DEL PROYECTO APT · PRESENTACIÓN FINAL 19-11-2026
-    ├── Evidencias Grupales/            → Presentación Proyecto (.pptx y .pdf)
-    ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante
-    └── Evidencias Proyecto/Documentacion/Diagramas/ → 5 diagramas SVG actualizados
+├── Fase 3/  ← CIERRE DEL PROYECTO APT · PRESENTACIÓN ANTE LA COMISIÓN 10-12-2026
+│   ├── Evidencias Grupales/            → Presentación Proyecto (.pptx y .pdf)
+│   ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante
+│   └── Evidencias Proyecto/Documentacion/Diagramas/ → diagramas SVG actualizados
+├── src/                    → código fuente (copia de la v1.4)
+└── maquinasVirtuales/      → configuración de Docker y de la VM
 ```
 
 ### Qué contiene cada evidencia
@@ -164,7 +165,7 @@ Capstone/
 | `Informe_Definicion_Proyecto_APT_Fase1` | Informe de fase 1 con abstract, resumen, fundamentación, objetivos, metodología, evidencias, plan de trabajo y Carta Gantt. |
 | `PLANILLA DE EVALUACIÓN FASE 1` | Planilla de evaluación grupal e individual. |
 
-La entrega de Fase 2 completa las guías oficiales y los documentos ágiles e incorpora evidencia de aplicación y base de datos. Consultar el [índice de Fase 2](Fase%202/README.md) para resultados, aportes y pendientes de aceptación. La entrega de Fase 3 cierra el proyecto con la presentación final, el diario de reflexión de cada integrante y los diagramas actualizados. Consultar el [índice de Fase 3](Fase%203/README.md).
+La entrega de Fase 2 completa las guías oficiales y los documentos ágiles e incorpora evidencia de aplicación y base de datos. El informe final 2.6 y el Documento 05 se actualizaron el 30-11-2026 a la v1.4; el resto de la Fase 2 conserva su corte. Consultar el [índice de Fase 2](Fase%202/README.md) para resultados, aportes y pendientes de aceptación. La entrega de Fase 3 cierra el proyecto con la presentación final, el diario de reflexión de cada integrante y los diagramas actualizados. Consultar el [índice de Fase 3](Fase%203/README.md).
 
 ## Enlaces
 
