@@ -1,7 +1,7 @@
 {
   "cutoff": "2026-10-16",
-  "actualizado": "2026-11-18",
-  "nota": "Documentos ágiles actualizados al cierre del Sprint 3; el resto conserva el corte.",
+  "actualizado": "2026-11-30",
+  "nota": "Documentos ágiles actualizados al cierre del Sprint 3 (18-11-2026); informe final 2.6 y Documento 05 actualizados a la v1.4 (30-11-2026); el resto conserva el corte.",
   "files": [
     {
       "path": "Evidencias Grupales/2.4_GuiaEstudiante_Fase 2_DesarrolloProyecto APT (Español).docx",
@@ -15,13 +15,13 @@
     },
     {
       "path": "Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT (Español).docx",
-      "bytes": 77506,
-      "sha256": "8b91af7669b4e50c3e700acf51c8a5cfe9623560ffacda7d65f62b28c366536e"
+      "bytes": 78277,
+      "sha256": "45387832649904b6604d8529d7ed3129e287b47a20061ffcbd0d5f42c829cefe"
     },
     {
       "path": "Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT (Inglés).docx",
-      "bytes": 76405,
-      "sha256": "e486890892e9753b18316948790e51f52ddd3ea45d5e1f836efb72b656e63ac1"
+      "bytes": 77213,
+      "sha256": "3f91c6cf47dd4b2d6c89243c00ed01a26834ef1a474756e723ba7aa14042a2ec"
     },
     {
       "path": "Evidencias Grupales/Informe_Avance_Proyecto_APT_Fase2.docx",
@@ -30,13 +30,13 @@
     },
     {
       "path": "Evidencias Individuales/Avila_Daniel_2.1_APT122_DiarioReflexionFase2.docx",
-      "bytes": 1287076,
-      "sha256": "82e6f43def2c594f39a82b7331dc127ebd82f280afbbd91617523adc81d2626c"
+      "bytes": 1287043,
+      "sha256": "9411ba16f95e80f2b608580b4f6d27fa572762a5038084ffa576999ea14c547e"
     },
     {
       "path": "Evidencias Individuales/Gonzalez_Raul_2.1_APT122_DiarioReflexionFase2.docx",
-      "bytes": 1287086,
-      "sha256": "dee12129d702c34c7a8ee45b733c81ef5eb0c05201e25578a7a984fae37942d9"
+      "bytes": 1287053,
+      "sha256": "ab45ff437700b884ec435692144f78738dc2c77cae828b2f4dc5898c0ea349fe"
     },
     {
       "path": "Evidencias Proyecto (version Agil)/Documento 01- Product Vision.docx",
@@ -60,8 +60,8 @@
     },
     {
       "path": "Evidencias Proyecto (version Agil)/Documento 05 - Documento de Diseño.docx",
-      "bytes": 503541,
-      "sha256": "6c8a1a89c45eab60190af97709bdc1d29f5ac229c39ecd162f7c998b5372e26d"
+      "bytes": 1155499,
+      "sha256": "40b81f6b0e60411ac790fa1c3e4f16de0b69233e6b36608eaf23c1d7384f705a"
     },
     {
       "path": "Evidencias Proyecto (version Agil)/Documento 06 - Retrospectivas.docx",
@@ -75,8 +75,8 @@
     },
     {
       "path": "Evidencias Proyecto/Documentacion/Control-entrega.md",
-      "bytes": 3132,
-      "sha256": "2146b6b81faaf9fdb199397eb8e37a5f9383783c8da26a2049a3909b5007696a"
+      "bytes": 3105,
+      "sha256": "e54cc9cc354ab0b8aca1bf94cb2a7fb398abfaad995bde856d1b40d763050aa5"
     },
     {
       "path": "Evidencias Proyecto/Documentacion/Diagramas/casos-uso.png",
@@ -265,8 +265,8 @@
     },
     {
       "path": "Evidencias Proyecto/Presentación Proyecto.pptx",
-      "bytes": 141218,
-      "sha256": "dfaa1ccf8ecae182fdc5798404c58b6e5fa092e34afc0042e69f8f868ea70510"
+      "bytes": 179310,
+      "sha256": "9c09d54a90cf483904c7e731ce1e6e5f36bcb891f95d0308356171e3c9afdd07"
     },
     {
       "path": "Evidencias Proyecto/Sistema/Aplicacion/README.md",
@@ -350,8 +350,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3911,
-      "sha256": "ceb6204ed5fb6a4e68bffd5b42cd16b66fcaa8ba303236efc1dacdaebc702e9b"
+      "bytes": 4566,
+      "sha256": "486e77328b2de6457430bb325781480234013ecbb7ccc22a8f8d2fc03a76bf40"
     }
   ]
 }

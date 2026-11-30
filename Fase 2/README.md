@@ -5,6 +5,8 @@ Corte: 16 de octubre de 2026. Equipo: Daniel Ávila y Raúl González. Capstone 
 Producción actual: https://terrenoconectado.cl (la demo de este corte estaba en un subdominio de DuckDNS, retirado el 14-11-2026).
 
 > **Actualización 18-11-2026.** Los documentos ágiles se actualizaron al cierre del Sprint 3: Product Vision, Product Backlog y Definition of Done pasan a la revisión 03, y se agregan el **Documento 03 - Sprint Backlog** y el **Documento 06 - Retrospectivas**. El resto de esta página conserva el corte del 16-10-2026.
+>
+> **Actualización 30-11-2026.** El informe final 2.6 (español e inglés) y el Documento 05 - Diseño (revisión 03) se actualizaron a la v1.4 en producción.
 
 ## Entrega organizada según el correo y la pauta
 
