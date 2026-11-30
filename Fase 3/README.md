@@ -1,12 +1,12 @@
 # Fase 3 de Terreno Conectado
 
-Cierre del Proyecto APT. Presentación final ante la comisión el 19 de noviembre de 2026. Equipo: Daniel Ávila y Raúl González. Capstone PTY4614, Ingeniería en Informática, sede Alameda.
+Cierre del Proyecto APT. Presentación final ante la comisión el 10 de diciembre de 2026. Equipo: Daniel Ávila y Raúl González. Capstone PTY4614, Ingeniería en Informática, sede Alameda.
 
 Producción: https://terrenoconectado.cl (la app en https://terrenoconectado.cl/app/).
 
 ## Evidencias
 
-- **Evidencias Grupales:** `Presentación Proyecto.pptx` (PowerPoint) y `Presentación Proyecto.pdf`, la presentación final de 14 láminas. Dura unos 15 minutos con la demo en vivo y tiempo para preguntas, según la guía 3.3.
+- **Evidencias Grupales:** `Presentación Proyecto.pptx` (PowerPoint) y `Presentación Proyecto.pdf`, la presentación de 14 láminas preparada para el 19 de noviembre de 2026. La guía 3.3 fija un máximo de 20 minutos, preguntas incluidas.
 - **Evidencias Individuales:** diario de reflexión 3.1 de cada integrante, identificado por apellido y nombre (`Avila_Daniel_…`, `Gonzalez_Raul_…`).
 
 ## Contenido de la presentación
@@ -25,8 +25,10 @@ Sigue los campos del Informe Final (guía 3.3):
 
 ## Evidencia técnica de respaldo
 
+- Informe final 2.6 (español e inglés), actualizado a la v1.4: [Fase 2/Evidencias Grupales](../Fase%202/Evidencias%20Grupales/)
 - Diagramas actualizados: [fuentes SVG y descripción](Evidencias%20Proyecto/Documentacion/Diagramas/README.md).
-- Código, especificaciones y pruebas: https://github.com/danielandresavilaj-cell/terreno-conectado
+- Código fuente: [src](../src/LEEME.md) · Docker: [maquinasVirtuales](../maquinasVirtuales/LEEME.md)
+- Código, especificaciones, pruebas e historial: https://github.com/danielandresavilaj-cell/terreno-conectado
 - Artefactos ágiles (Product Vision, Product Backlog, Sprint Backlog, Definition of Done, Retrospectivas): [Fase 2/Evidencias Proyecto (version Agil)](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/)
 - Resultados de validación al 18-11-2026:
   - 816 pruebas automatizadas;
