@@ -1,0 +1,78 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+!infra/.env.prod.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Estado local de Claude Code (vista previa y registros de la herramienta).
+# Lo compartible se versionaría como `.claude/settings.json`; hoy no hay.
+.claude/launch.json
+.claude/.cc-writes/
+
+# Logs
+*.log
+
+# Harness del spike xlsx — entradas temporales de bundle que genera bench.mjs
+shared/scripts/spike-xlsx/.spike-entry-*
+logs/
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Artefactos locales de la presentación académica (no son código del producto).
+.ppt-build/
+
+# Binding nativo de SWC en Windows: se materializa fuera de AppData para que
+# sus ACL sean verificables por el runtime. Nunca contiene código del proyecto.
+.swc-native-cache/
+
+# Reporte crudo de Lighthouse (NFR-07): se publica como artefacto en CI
+frontend/lighthouse-report.json
+
+# Harness E2E (issue #10): `stack.json` con las URLs de la corrida (incluye
+# la connection string de Postgres), los resultados y el volumen de sync.
+frontend/e2e/.stack/
+
+# Docker / infra local
+*.sqlite
+pgdata/
+
+# Bytes de adjuntos sincronizados (TSK-WS-007, SYNC_VOLUME)
+.vol/
+infra/backups/
+infra/.release*
+infra/backup/*.conf
+infra/backup/*.key
+infra/.operations.lock/
+infra/secrets/
+
+# Nota: `.github/` ya NO se excluye.
+# Se excluía como rodeo porque el PAT de `git:https://github.com` no tiene el
+# scope `workflow`, y GitHub rechaza el push si un commit toca un archivo de
+# workflow sin ese scope.
+#
+# Estado (2026-10-06, cierra #14): `.github/workflows/ci.yml` ya está versionado
+# y activo (se subió con un token que sí tiene el scope). Si haces push LOCAL de
+# cambios a workflows, tu PAT sigue necesitando el scope `workflow`; edítalos vía
+# web/API o regenera tu token. La rama local `ci/workflow-parkada` quedó obsoleta.
+
+# Claves de la empresa de demostración (infra/tools/demo-datos.mjs). Nunca al repo (Art. IX).
+.demo-cuentas.local.json
+
+# Fotos de la empresa de demostración (créditos en infra/tools/demo-fotos-creditos.md).
+.demo-fotos/
