@@ -146,7 +146,7 @@ Capstone/
 │   │                                          04 Definition of Done, 05 Diseño, 06 Retrospectivas
 │   └── Evidencias Proyecto/ → Presentación, documentación y sistema
 ├── Fase 3/  ← CIERRE DEL PROYECTO APT · PRESENTACIÓN ANTE LA COMISIÓN 10-12-2026
-│   ├── Evidencias Grupales/            → Presentación Proyecto (.pptx y .pdf)
+│   ├── Evidencias Grupales/            → Presentación del 10-12 y versión del 19-11 (.pptx y .pdf)
 │   ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante
 │   └── Evidencias Proyecto/Documentacion/Diagramas/ → diagramas SVG actualizados
 ├── src/                    → código fuente (copia de la v1.4)
