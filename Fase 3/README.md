@@ -7,7 +7,8 @@ Producción: https://terrenoconectado.cl (la app en https://terrenoconectado.cl/
 ## Evidencias
 
 - **Evidencias Grupales:**
-  - `Presentación Proyecto - 10 de diciembre` (.pptx y .pdf): la presentación de 13 láminas para la comisión del 10 de diciembre de 2026. Dura unos 15 minutos con la demo en vivo; la guía 3.3 fija un máximo de 20, preguntas incluidas.
+  - `Presentación Proyecto - 10 de diciembre` (.pptx y .pdf): la presentación de 12 láminas para la comisión del 10 de diciembre de 2026. Dura unos 14 minutos con la demo en vivo; la guía 3.3 fija un máximo de 20, preguntas incluidas.
+  - `Guion Presentación - 10 de diciembre` (.docx): qué dice cada integrante en cada lámina, con tiempos y un anexo de respuestas para las preguntas de la comisión.
   - `Presentación Proyecto` (.pptx y .pdf): la versión de 14 láminas preparada para el 19 de noviembre de 2026, que se conserva sin cambios.
 - **Evidencias Individuales:** diario de reflexión 3.1 de cada integrante, identificado por apellido y nombre (`Avila_Daniel_…`, `Gonzalez_Raul_…`).
 
@@ -22,8 +23,9 @@ Sigue los campos del Informe Final (guía 3.3):
 5. Evidencias funcionales con capturas reales de la app.
 6. Demo en vivo.
 7. Validación.
-8. Dificultades y ajustes, incluida la retroalimentación de la Fase 2.
-9. Cierre y próximos pasos.
+8. Cierre y próximos pasos.
+
+Las dificultades y sus ajustes, incluida la retroalimentación de la Fase 2, no tienen lámina propia: están en el anexo del guion para responder si la comisión pregunta.
 
 ## Evidencia técnica de respaldo
 
