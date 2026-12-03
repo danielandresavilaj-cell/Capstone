@@ -140,7 +140,7 @@ Capstone/
 │   │   ├── Carta_GANTT.jpeg
 │   │   └── PLANILLA DE EVALUACIÓN FASE 1.xlsx
 │   └── Evidencias Individuales/        → 1.1, 1.2, 1.3 por integrante
-├── Fase 2/  ← EVIDENCIAS AL CORTE 16-10-2026 · DOCUMENTOS ÁGILES AL 18-11-2026 · 2.6 Y DISEÑO AL 30-11-2026
+├── Fase 2/  ← EVIDENCIAS AL CORTE 16-10-2026 · DOCUMENTOS ÁGILES AL 18-11-2026 · 2.6 AL 30-11-2026 · DISEÑO AL 03-12-2026
 │   ├── Evidencias Grupales/            → 2.4, 2.6
 │   ├── Evidencias Individuales/        → 2.1 por integrante
 │   ├── Evidencias Proyecto (version Agil)/   → 01 Product Vision, 02 Product Backlog, 03 Sprint Backlog,
@@ -168,7 +168,7 @@ Capstone/
 | `Presentación Proyecto` | Presentación de la Fase 1 en .pptx, armada desde el PDF que se presentó (una imagen por lámina). El PDF se conserva. |
 | `PLANILLA DE EVALUACIÓN FASE 1` | Planilla de evaluación grupal e individual. |
 
-La entrega de Fase 2 completa las guías oficiales y los documentos ágiles e incorpora evidencia de aplicación y base de datos. El informe final 2.6 y el Documento 05 se actualizaron el 30-11-2026 a la v1.4; el resto de la Fase 2 conserva su corte. Consultar el [índice de Fase 2](Fase%202/README.md) para resultados, aportes y pendientes de aceptación. La entrega de Fase 3 cierra el proyecto con la presentación final, el diario de reflexión de cada integrante y los diagramas actualizados. Consultar el [índice de Fase 3](Fase%203/README.md).
+La entrega de Fase 2 completa las guías oficiales y los documentos ágiles e incorpora evidencia de aplicación y base de datos. El informe final 2.6 y el Documento 05 se actualizaron el 30-11-2026 a la v1.4, y el Documento 05 se amplió el 03-12-2026 (revisión 04); el resto de la Fase 2 conserva su corte. Consultar el [índice de Fase 2](Fase%202/README.md) para resultados, aportes y pendientes de aceptación. La entrega de Fase 3 cierra el proyecto con la presentación final, el diario de reflexión de cada integrante y los diagramas actualizados. Consultar el [índice de Fase 3](Fase%203/README.md).
 
 ## Enlaces
 
