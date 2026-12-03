@@ -7,25 +7,29 @@ Producción: https://terrenoconectado.cl (la app en https://terrenoconectado.cl/
 ## Evidencias
 
 - **Evidencias Grupales:**
-  - `Presentación Final del proyecto (Español)` (.pptx y .pdf): la presentación de 12 láminas para la comisión del 10 de diciembre de 2026. Dura unos 14 minutos con la demo en vivo; la guía 3.3 fija un máximo de 20, preguntas incluidas.
+  - `Presentación Final del proyecto (Español)` (.pptx y .pdf): la presentación de 15 láminas para la comisión del 10 de diciembre de 2026. Dura unos 19 minutos: 11:20 de exposición y 8:00 de demo en vivo, dentro del máximo de 20 que fija la pauta de la ES4 (12 de exposición y 8 de demo sugeridos).
   - `Guion Presentación - 10 de diciembre` (.docx): qué dice cada integrante en cada lámina, con tiempos y un anexo de respuestas para las preguntas de la comisión.
 - **Versiones anteriores:** `Presentación 19 de noviembre (14 láminas)` (.pptx y .pdf), preparada para el 19 de noviembre de 2026 y conservada sin cambios. Queda fuera de Evidencias Grupales para no confundirla con la entrega final.
 - **Evidencias Individuales:** diario de reflexión 3.1 de cada integrante, identificado por apellido y nombre (`Avila_Daniel_…`, `Gonzalez_Raul_…`).
 
 ## Contenido de la presentación
 
-Sigue los campos del Informe Final (guía 3.3):
+Sigue el temario de la ES4 que entregó el docente y los campos del Informe Final (guía 3.3):
 
-1. Relevancia del proyecto.
-2. Objetivos.
-3. Metodología: Scrum adaptado con sprints.
-4. Solución y arquitectura.
-5. Evidencias funcionales con capturas reales de la app.
-6. Demo en vivo.
-7. Validación.
-8. Cierre y próximos pasos.
+| Tema de la pauta | Láminas |
+| :--- | :--- |
+| Describe el problema | 2 El problema · 3 Objetivos |
+| Vínculo con el perfil de egreso | 4 Perfil de egreso: las cuatro competencias definidas en la Fase 1 y cómo se aplicaron |
+| Metodología | 5 Metodología: Scrum adaptado con sprints |
+| Describe el producto | 6 La solución · 7 En terreno · 9 Supervisión y Gerencia · 10 A quién le sirve |
+| Arquitectura y tecnologías | 8 Arquitectura, en lenguaje técnico |
+| Demo en vivo de la funcionalidad relevante (8 minutos) | 11 Demo: captura sin señal, sincronización, supervisión, Gerencia, formulario nuevo y administración |
+| Evidencias y validación | 12 Validación |
+| Planificación original, alteraciones y lecciones | 13 Planificación: Carta Gantt de la Fase 1 contra lo real |
+| Desarrollo profesional de cada integrante | 14 Desarrollo profesional, a partir del diario de reflexión 3.1 |
+| Cierre | 15 Cierre y próximos pasos |
 
-Las dificultades y sus ajustes, incluida la retroalimentación de la Fase 2, no tienen lámina propia: están en el anexo del guion para responder si la comisión pregunta.
+Las dificultades y sus ajustes, incluida la retroalimentación de la Fase 2, están en el anexo del guion para responder si la comisión pregunta.
 
 ## Evidencia técnica de respaldo
 
