@@ -12,4 +12,6 @@ Estos cinco diagramas reemplazan a la versión del 18 de noviembre, que tenía r
 - `modelo-er.svg`: relaciones principales, con activos QR, firmas y hallazgos de inspección o de bitácora.
 - `secuencia.svg`: captura sin señal, sincronización idempotente, RLS y gestión posterior.
 
+La carpeta [`secuencias/`](secuencias/README.md) tiene un diagrama de secuencia por cada historia de usuario implementada (HU01 a HU16), en SVG y PNG. Son los del anexo del Documento 05, revisión 05 (3 de diciembre de 2026).
+
 El modelo ER es una vista resumida de 18 de las 22 tablas de dominio. Los avisos y la programación recurrente no se muestran como funciones disponibles.

@@ -150,7 +150,7 @@ Capstone/
 │   ├── Evidencias Grupales/            → Presentación Final del proyecto (Español) (.pptx y .pdf) y su guion
 │   ├── Versiones anteriores/           → presentación del 19-11, conservada sin cambios
 │   ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante
-│   └── Evidencias Proyecto/Documentacion/Diagramas/ → diagramas SVG actualizados
+│   └── Evidencias Proyecto/Documentacion/Diagramas/ → diagramas SVG actualizados y secuencias por historia
 ├── src/                    → código fuente (copia de la v1.4)
 └── maquinasVirtuales/      → configuración de Docker y de la VM
 ```
@@ -168,7 +168,7 @@ Capstone/
 | `Presentación Proyecto` | Presentación de la Fase 1 en .pptx, armada desde el PDF que se presentó (una imagen por lámina). El PDF se conserva. |
 | `PLANILLA DE EVALUACIÓN FASE 1` | Planilla de evaluación grupal e individual. |
 
-La entrega de Fase 2 completa las guías oficiales y los documentos ágiles e incorpora evidencia de aplicación y base de datos. El informe final 2.6 y el Documento 05 se actualizaron el 30-11-2026 a la v1.4, y el Documento 05 se amplió el 03-12-2026 (revisión 04); el resto de la Fase 2 conserva su corte. Consultar el [índice de Fase 2](Fase%202/README.md) para resultados, aportes y pendientes de aceptación. La entrega de Fase 3 cierra el proyecto con la presentación final, el diario de reflexión de cada integrante y los diagramas actualizados. Consultar el [índice de Fase 3](Fase%203/README.md).
+La entrega de Fase 2 completa las guías oficiales y los documentos ágiles e incorpora evidencia de aplicación y base de datos. El informe final 2.6 y el Documento 05 se actualizaron el 30-11-2026 a la v1.4, y el Documento 05 se amplió el 03-12-2026 (revisión 05, con un diagrama de secuencia por historia de usuario); el resto de la Fase 2 conserva su corte. Consultar el [índice de Fase 2](Fase%202/README.md) para resultados, aportes y pendientes de aceptación. La entrega de Fase 3 cierra el proyecto con la presentación final, el diario de reflexión de cada integrante y los diagramas actualizados. Consultar el [índice de Fase 3](Fase%203/README.md).
 
 ## Enlaces
 

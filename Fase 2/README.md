@@ -8,7 +8,7 @@ Producción actual: https://terrenoconectado.cl (la demo de este corte estaba en
 >
 > **Actualización 30-11-2026.** El informe final 2.6 (español e inglés) y el Documento 05 - Diseño (revisión 03) se actualizaron a la v1.4 en producción.
 >
-> **Actualización 03-12-2026.** El Documento 05 - Diseño pasa a la revisión 04: agrega principios y decisiones, diagrama de arquitectura, componentes, comunicación entre servicios, diccionario del modelo de datos, diseño Docker, seguridad y trazabilidad con las historias de usuario.
+> **Actualización 03-12-2026.** El Documento 05 - Diseño pasa a la revisión 04: agrega principios y decisiones, diagrama de arquitectura, componentes, comunicación entre servicios, diccionario del modelo de datos, diseño Docker, seguridad y trazabilidad con las historias de usuario. El mismo día pasa a la revisión 05, con un anexo de 16 diagramas de secuencia, uno por cada historia de usuario implementada.
 
 ## Entrega organizada según el correo y la pauta
 

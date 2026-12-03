@@ -31,6 +31,7 @@ Las dificultades y sus ajustes, incluida la retroalimentación de la Fase 2, no 
 
 - Informe final 2.6 (español e inglés), actualizado a la v1.4: [Fase 2/Evidencias Grupales](../Fase%202/Evidencias%20Grupales/)
 - Diagramas actualizados: [fuentes SVG y descripción](Evidencias%20Proyecto/Documentacion/Diagramas/README.md).
+- Diagramas de secuencia por historia de usuario (HU01 a HU16): [índice](Evidencias%20Proyecto/Documentacion/Diagramas/secuencias/README.md).
 - Código fuente: [src](../src/LEEME.md) · Docker: [maquinasVirtuales](../maquinasVirtuales/LEEME.md)
 - Código, especificaciones, pruebas e historial: https://github.com/danielandresavilaj-cell/terreno-conectado
 - Artefactos ágiles (Product Vision, Product Backlog, Sprint Backlog, Definition of Done, Retrospectivas): [Fase 2/Evidencias Proyecto (version Agil)](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/)
