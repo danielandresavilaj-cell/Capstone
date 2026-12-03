@@ -13,7 +13,7 @@ Producción actual: https://terrenoconectado.cl (la demo de este corte estaba en
 - **Evidencias Grupales:** 2.4 en español e inglés, 2.6 en español e inglés e informe de avance corregido.
 - **Evidencias Individuales:** diario 2.1 identificado por apellido/nombre de cada estudiante.
 - **Evidencias Proyecto (version Agil):** 01 Product Vision, 02 Product Backlog, 03 Sprint Backlog, 04 Definition of Done, 05 Diseño y 06 Retrospectivas (03 y 06 agregados el 18-11-2026).
-- **Evidencias Proyecto:** Presentación Proyecto.pptx, guion, documentación y Sistema (Aplicacion / Base de datos).
+- **Evidencias Proyecto:** Presentación Proyecto.pptx, documentación y Sistema (Aplicacion / Base de datos).
 
 Se conserva únicamente la versión ágil, acorde con el desarrollo iterativo e incremental, el backlog y los criterios de aceptación utilizados por el equipo.
 
