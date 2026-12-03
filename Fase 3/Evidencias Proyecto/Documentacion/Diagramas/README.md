@@ -3,8 +3,9 @@
 **Revisión:** Fase 3 · 30 de noviembre de 2026
 **Fuente:** código y 28 migraciones del commit `0442c94` (v1.4) del [repositorio de producto](https://github.com/danielandresavilaj-cell/terreno-conectado).
 
-Estos cinco diagramas reemplazan a la versión del 18 de noviembre, que tenía relaciones incorrectas en el modelo ER y textos fuera de sus cajas (queda en el historial de Git). Son los mismos insertos en el Documento 05 - Diseño, revisión 03. Los originales de Fase 2 se conservan como registro del corte anterior.
+Estos cinco diagramas reemplazan a la versión del 18 de noviembre, que tenía relaciones incorrectas en el modelo ER y textos fuera de sus cajas (queda en el historial de Git). Son los mismos insertos en el Documento 05 - Diseño, revisión 04. Los originales de Fase 2 se conservan como registro del corte anterior.
 
+- `arquitectura.png`: zonas del dispositivo, la VM y los servicios externos, con la comunicación entre ellos (agregado el 3 de diciembre de 2026 para la revisión 04 del Documento 05).
 - `casos-uso.svg`: actores y operaciones de la v1.4, incluidas captura sin señal, QR, firma y seguimiento de hallazgos.
 - `clases.svg`: tipos locales, módulos de captura y sincronización, y servicios NestJS.
 - `componentes.svg`: PWA, almacenamiento local, entrada HTTPS, API, PostgreSQL, adjuntos, respaldo y despliegue.

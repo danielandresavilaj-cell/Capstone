@@ -1,7 +1,7 @@
 {
   "cutoff": "2026-10-16",
-  "actualizado": "2026-11-30",
-  "nota": "Documentos ágiles actualizados al cierre del Sprint 3 (18-11-2026); informe final 2.6 y Documento 05 actualizados a la v1.4 (30-11-2026); el resto conserva el corte.",
+  "actualizado": "2026-12-03",
+  "nota": "Documentos ágiles actualizados al cierre del Sprint 3 (18-11-2026); informe final 2.6 y Documento 05 actualizados a la v1.4 (30-11-2026); Documento 05 ampliado a la revisión 04 (03-12-2026); el resto conserva el corte.",
   "files": [
     {
       "path": "Evidencias Grupales/2.4_GuiaEstudiante_Fase 2_DesarrolloProyecto APT (Español).docx",
@@ -60,8 +60,8 @@
     },
     {
       "path": "Evidencias Proyecto (version Agil)/Documento 05 - Documento de Diseño.docx",
-      "bytes": 1155499,
-      "sha256": "40b81f6b0e60411ac790fa1c3e4f16de0b69233e6b36608eaf23c1d7384f705a"
+      "bytes": 1389526,
+      "sha256": "7616794d86491dddd771460af6dcd5bc21266debd0f70ee363968520c05b62e3"
     },
     {
       "path": "Evidencias Proyecto (version Agil)/Documento 06 - Retrospectivas.docx",
