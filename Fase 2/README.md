@@ -8,13 +8,13 @@ Producción actual: https://terrenoconectado.cl (la demo de este corte estaba en
 >
 > **Actualización 30-11-2026.** El informe final 2.6 (español e inglés) y el Documento 05 - Diseño (revisión 03) se actualizaron a la v1.4 en producción.
 >
-> **Actualización 03-12-2026.** El Documento 05 - Diseño pasa a la revisión 04: agrega principios y decisiones, diagrama de arquitectura, componentes, comunicación entre servicios, diccionario del modelo de datos, diseño Docker, seguridad y trazabilidad con las historias de usuario. El mismo día pasa a la revisión 05, con un anexo de 16 diagramas de secuencia, uno por cada historia de usuario implementada.
+> **Actualización 03-12-2026.** El Documento 05 - Diseño pasa a la revisión 04: agrega principios y decisiones, diagrama de arquitectura, componentes, comunicación entre servicios, diccionario del modelo de datos, diseño Docker, seguridad y trazabilidad con las historias de usuario. El mismo día pasa a la revisión 05, con un anexo de 16 diagramas de secuencia, uno por cada historia de usuario implementada. El Documento 06 - Retrospectivas pasa a la revisión 02: una acta por sprint, en su propia página, con los datos de la reunión y espacio para la firma de los integrantes y del docente.
 
 ## Entrega organizada según el correo y la pauta
 
 - **Evidencias Grupales:** 2.4 en español e inglés, 2.6 en español e inglés e informe de avance corregido.
 - **Evidencias Individuales:** diario 2.1 identificado por apellido/nombre de cada estudiante.
-- **Evidencias Proyecto (version Agil):** 01 Product Vision, 02 Product Backlog, 03 Sprint Backlog, 04 Definition of Done, 05 Diseño y 06 Retrospectivas (03 y 06 agregados el 18-11-2026).
+- **Evidencias Proyecto (version Agil):** 01 Product Vision, 02 Product Backlog, 03 Sprint Backlog, 04 Definition of Done, 05 Diseño y 06 Retrospectivas (03 y 06 agregados el 18-11-2026; 06 en formato de acta desde el 03-12-2026).
 - **Evidencias Proyecto:** Presentación Proyecto.pptx, documentación y Sistema (Aplicacion / Base de datos).
 
 Se conserva únicamente la versión ágil, acorde con el desarrollo iterativo e incremental, el backlog y los criterios de aceptación utilizados por el equipo.

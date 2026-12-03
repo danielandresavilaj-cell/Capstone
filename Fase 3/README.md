@@ -34,7 +34,7 @@ Las dificultades y sus ajustes, incluida la retroalimentación de la Fase 2, no 
 - Diagramas de secuencia por historia de usuario (HU01 a HU16): [índice](Evidencias%20Proyecto/Documentacion/Diagramas/secuencias/README.md).
 - Código fuente: [src](../src/LEEME.md) · Docker: [maquinasVirtuales](../maquinasVirtuales/LEEME.md)
 - Código, especificaciones, pruebas e historial: https://github.com/danielandresavilaj-cell/terreno-conectado
-- Artefactos ágiles (Product Vision, Product Backlog, Sprint Backlog, Definition of Done, Retrospectivas): [Fase 2/Evidencias Proyecto (version Agil)](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/)
+- Artefactos ágiles (Product Vision, Product Backlog, Sprint Backlog, Definition of Done, actas de retrospectiva): [Fase 2/Evidencias Proyecto (version Agil)](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/)
 - Resultados de validación al 18-11-2026:
   - 816 pruebas automatizadas;
   - 28 E2E y de caos en CI nocturno;
