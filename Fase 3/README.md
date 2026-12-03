@@ -7,9 +7,9 @@ Producción: https://terrenoconectado.cl (la app en https://terrenoconectado.cl/
 ## Evidencias
 
 - **Evidencias Grupales:**
-  - `Presentación Proyecto - 10 de diciembre` (.pptx y .pdf): la presentación de 12 láminas para la comisión del 10 de diciembre de 2026. Dura unos 14 minutos con la demo en vivo; la guía 3.3 fija un máximo de 20, preguntas incluidas.
+  - `Presentación Final del proyecto (Español)` (.pptx y .pdf): la presentación de 12 láminas para la comisión del 10 de diciembre de 2026. Dura unos 14 minutos con la demo en vivo; la guía 3.3 fija un máximo de 20, preguntas incluidas.
   - `Guion Presentación - 10 de diciembre` (.docx): qué dice cada integrante en cada lámina, con tiempos y un anexo de respuestas para las preguntas de la comisión.
-  - `Presentación Proyecto` (.pptx y .pdf): la versión de 14 láminas preparada para el 19 de noviembre de 2026, que se conserva sin cambios.
+- **Versiones anteriores:** `Presentación 19 de noviembre (14 láminas)` (.pptx y .pdf), preparada para el 19 de noviembre de 2026 y conservada sin cambios. Queda fuera de Evidencias Grupales para no confundirla con la entrega final.
 - **Evidencias Individuales:** diario de reflexión 3.1 de cada integrante, identificado por apellido y nombre (`Avila_Daniel_…`, `Gonzalez_Raul_…`).
 
 ## Contenido de la presentación

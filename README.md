@@ -70,7 +70,7 @@ Detalle completo de la ejecución en el [README de terreno-conectado](https://gi
 spec → plan → tasks → código → tests → evidencia
 ```
 
-- **Sprints de dos semanas**, como se declaró en la Fase 1. Planificación los lunes (del Product Backlog al sprint, con Definition of Ready) y revisión y retrospectiva los viernes.
+- **Sprints:** en la Fase 1 se planificaron de dos semanas. En la práctica, el Sprint 2 duró una semana por la entrega de la Fase 2 y el Sprint 3, once días, después del receso. Planificación los lunes (del Product Backlog al sprint, con Definition of Ready) y revisión y retrospectiva los viernes.
 - **Tablero** de GitHub Projects ([Sprint Board](https://github.com/users/danielandresavilaj-cell/projects/1)), con un máximo de 2 tarjetas en curso por persona; una tarjeta = una rama = un PR; seguimiento diario y comentario de traspaso en cada tarjeta.
 - **Definition of Done**: CI en verde (lint, tipos, build, pruebas y escaneo de secretos), spec actualizado en el mismo PR y revisión contra el criterio de aceptación.
 - Specs, documentación y commits en **español**.
@@ -135,6 +135,7 @@ Capstone/
 │   │   ├── 1.4_APT122_FormativaFase1.docx
 │   │   ├── 1.5_GuiaEstudiante_Fase 1_Definicion Proyecto APT.docx
 │   │   ├── Informe_Definicion_Proyecto_APT_Fase1.docx
+│   │   ├── Presentación Proyecto.pptx
 │   │   ├── Presentacion_Fase1_Terreno_Conectado.pdf
 │   │   ├── Carta_GANTT.jpeg
 │   │   └── PLANILLA DE EVALUACIÓN FASE 1.xlsx
@@ -146,7 +147,8 @@ Capstone/
 │   │                                          04 Definition of Done, 05 Diseño, 06 Retrospectivas
 │   └── Evidencias Proyecto/ → Presentación, documentación y sistema
 ├── Fase 3/  ← CIERRE DEL PROYECTO APT · PRESENTACIÓN ANTE LA COMISIÓN 10-12-2026
-│   ├── Evidencias Grupales/            → Presentación del 10-12 y versión del 19-11 (.pptx y .pdf)
+│   ├── Evidencias Grupales/            → Presentación Final del proyecto (Español) (.pptx y .pdf) y su guion
+│   ├── Versiones anteriores/           → presentación del 19-11, conservada sin cambios
 │   ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante
 │   └── Evidencias Proyecto/Documentacion/Diagramas/ → diagramas SVG actualizados
 ├── src/                    → código fuente (copia de la v1.4)
@@ -163,6 +165,7 @@ Capstone/
 | `1.4 Formativa Fase 1` | Pauta de evaluación formativa (semana 2). |
 | `1.5 Guía Estudiante` | Formulario oficial de definición del Proyecto APT, completo por el equipo. |
 | `Informe_Definicion_Proyecto_APT_Fase1` | Informe de fase 1 con abstract, resumen, fundamentación, objetivos, metodología, evidencias, plan de trabajo y Carta Gantt. |
+| `Presentación Proyecto` | Presentación de la Fase 1 en .pptx, armada desde el PDF que se presentó (una imagen por lámina). El PDF se conserva. |
 | `PLANILLA DE EVALUACIÓN FASE 1` | Planilla de evaluación grupal e individual. |
 
 La entrega de Fase 2 completa las guías oficiales y los documentos ágiles e incorpora evidencia de aplicación y base de datos. El informe final 2.6 y el Documento 05 se actualizaron el 30-11-2026 a la v1.4; el resto de la Fase 2 conserva su corte. Consultar el [índice de Fase 2](Fase%202/README.md) para resultados, aportes y pendientes de aceptación. La entrega de Fase 3 cierra el proyecto con la presentación final, el diario de reflexión de cada integrante y los diagramas actualizados. Consultar el [índice de Fase 3](Fase%203/README.md).
