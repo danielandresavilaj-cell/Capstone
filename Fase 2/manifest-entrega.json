@@ -1,7 +1,7 @@
 {
   "cutoff": "2026-10-16",
-  "actualizado": "2026-12-03",
-  "nota": "Documentos ágiles actualizados al cierre del Sprint 3 (18-11-2026); informe final 2.6 y Documento 05 actualizados a la v1.4 (30-11-2026); Documento 05 ampliado a la revisión 04 y con anexo de diagramas de secuencia en la revisión 05, Documento 06 en formato de acta, revisión 02, y Documento 05 con requisitos no funcionales, pruebas e innovación, revisión 06 (03-12-2026); el resto conserva el corte.",
+  "actualizado": "2026-12-08",
+  "nota": "Documentos ágiles actualizados al cierre del Sprint 3 (18-11-2026); informe final 2.6 y Documento 05 actualizados a la v1.4 (30-11-2026); Documento 05 ampliado a la revisión 04 y con anexo de diagramas de secuencia en la revisión 05, Documento 06 en formato de acta, revisión 02, y Documento 05 con requisitos no funcionales, pruebas e innovación, revisión 06 (03-12-2026); informe final 2.6 en español con índice, Abstract y Resumen (08-12-2026); el resto conserva el corte.",
   "files": [
     {
       "path": "Evidencias Grupales/2.4_GuiaEstudiante_Fase 2_DesarrolloProyecto APT (Español).docx",
@@ -15,8 +15,8 @@
     },
     {
       "path": "Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT (Español).docx",
-      "bytes": 79300,
-      "sha256": "78a51c2b4c3c9243594a623c5785b5465a50c2cf39dfd638710a285a8a686ff1"
+      "bytes": 90313,
+      "sha256": "04472a9d24a328dc87e888ae5c12947bb9d0ac0cb6709dbfa91a14b6899e0f9a"
     },
     {
       "path": "Evidencias Grupales/2.6_GuiaEstudiante_Fase 2_Informe Final Proyecto APT (Inglés).docx",
