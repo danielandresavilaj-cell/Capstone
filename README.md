@@ -133,23 +133,23 @@ Capstone/
 ├── Fase 1/  ← COMPLETADA
 │   ├── Evidencias Grupales/
 │   │   ├── 1.4_APT122_FormativaFase1.docx
-│   │   ├── 1.5_GuiaEstudiante_Fase 1_Definicion Proyecto APT.docx
+│   │   ├── 1.5_GuiaEstudiante_Fase 1_Definicion Proyecto APT (Español).docx
 │   │   ├── Informe_Definicion_Proyecto_APT_Fase1.docx
 │   │   ├── Presentación Proyecto.pptx
 │   │   ├── Presentacion_Fase1_Terreno_Conectado.pdf
 │   │   ├── Carta_GANTT.jpeg
 │   │   └── PLANILLA DE EVALUACIÓN FASE 1.xlsx
 │   └── Evidencias Individuales/        → 1.1, 1.2, 1.3 por integrante
-├── Fase 2/  ← EVIDENCIAS AL CORTE 16-10-2026 · DOCUMENTOS ÁGILES AL 18-11-2026 · 2.6 AL 30-11-2026 · DISEÑO AL 03-12-2026
+├── Fase 2/  ← EVIDENCIAS AL CORTE 16-10-2026 · DOCUMENTOS ÁGILES AL 18-11-2026 · 2.6 AL 08-12-2026 · DISEÑO AL 03-12-2026
 │   ├── Evidencias Grupales/            → 2.4, 2.6
-│   ├── Evidencias Individuales/        → 2.1 por integrante
+│   ├── Evidencias Individuales/        → 2.1 por integrante y autoevaluación 2.2
 │   ├── Evidencias Proyecto (version Agil)/   → 01 Product Vision, 02 Product Backlog, 03 Sprint Backlog,
 │   │                                          04 Definition of Done, 05 Diseño, 06 Retrospectivas
 │   └── Evidencias Proyecto/ → Presentación, documentación y sistema
 ├── Fase 3/  ← CIERRE DEL PROYECTO APT · PRESENTACIÓN ANTE LA COMISIÓN 10-12-2026
-│   ├── Evidencias Grupales/            → Presentación Final del proyecto (Español) (.pptx y .pdf) y su guion
+│   ├── Evidencias Grupales/            → Presentación Final del proyecto (Español) (.pptx y .pdf)
 │   ├── Versiones anteriores/           → presentación del 19-11, conservada sin cambios
-│   ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante
+│   ├── Evidencias Individuales/        → Diario de reflexión 3.1 por integrante y autoevaluación 3.2
 │   └── Evidencias Proyecto/Documentacion/Diagramas/ → diagramas SVG actualizados y secuencias por historia
 ├── src/                    → código fuente (copia de la v1.4)
 └── maquinasVirtuales/      → configuración de Docker y de la VM
