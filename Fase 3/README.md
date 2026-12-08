@@ -26,7 +26,7 @@ Sigue el temario de la ES4 que entregó el docente y los campos del Informe Fina
 | Evidencias y validación | 13 Validación |
 | Planificación original, alteraciones y lecciones | 10 Planificación: lo planificado en la Fase 1, lo que cambió y lo aprendido |
 | Desarrollo profesional de cada integrante | 14 Desarrollo profesional, a partir del diario de reflexión 3.1 |
-| Cierre | 15 Cierre y próximos pasos |
+| Cierre | 15 Cierre: el producto terminado y un QR para probarlo |
 
 ## Evidencia técnica de respaldo
 
